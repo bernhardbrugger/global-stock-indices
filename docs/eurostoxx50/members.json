@@ -1,0 +1,202 @@
+[
+  {
+    "symbol": "ABI.BR",
+    "name": "Anheuser-Busch InBev"
+  },
+  {
+    "symbol": "AD.AS",
+    "name": "Ahold Delhaize"
+  },
+  {
+    "symbol": "ADS.DE",
+    "name": "Adidas"
+  },
+  {
+    "symbol": "ADYEN.AS",
+    "name": "Adyen"
+  },
+  {
+    "symbol": "AI.PA",
+    "name": "Air Liquide"
+  },
+  {
+    "symbol": "AIR.PA",
+    "name": "Airbus"
+  },
+  {
+    "symbol": "ALV.DE",
+    "name": "Allianz"
+  },
+  {
+    "symbol": "ARGX.BR",
+    "name": "Argenx"
+  },
+  {
+    "symbol": "ASML.AS",
+    "name": "ASML Holding"
+  },
+  {
+    "symbol": "BAS.DE",
+    "name": "BASF"
+  },
+  {
+    "symbol": "BAYN.DE",
+    "name": "Bayer"
+  },
+  {
+    "symbol": "BBVA.MC",
+    "name": "BBVA"
+  },
+  {
+    "symbol": "BMW.DE",
+    "name": "BMW"
+  },
+  {
+    "symbol": "BN.PA",
+    "name": "Danone"
+  },
+  {
+    "symbol": "BNP.PA",
+    "name": "BNP Paribas"
+  },
+  {
+    "symbol": "CS.PA",
+    "name": "Axa"
+  },
+  {
+    "symbol": "DB1.DE",
+    "name": "Deutsche Börse"
+  },
+  {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank"
+  },
+  {
+    "symbol": "DG.PA",
+    "name": "Vinci SA"
+  },
+  {
+    "symbol": "DHL.DE",
+    "name": "Deutsche Post"
+  },
+  {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom"
+  },
+  {
+    "symbol": "EL.PA",
+    "name": "EssilorLuxottica"
+  },
+  {
+    "symbol": "ENEL.MI",
+    "name": "Enel"
+  },
+  {
+    "symbol": "ENGI.PA",
+    "name": "Engie"
+  },
+  {
+    "symbol": "ENI.MI",
+    "name": "Eni"
+  },
+  {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy"
+  },
+  {
+    "symbol": "IBE.MC",
+    "name": "Iberdrola"
+  },
+  {
+    "symbol": "IFX.DE",
+    "name": "Infineon Technologies"
+  },
+  {
+    "symbol": "INGA.AS",
+    "name": "ING Group"
+  },
+  {
+    "symbol": "ISP.MI",
+    "name": "Intesa Sanpaolo"
+  },
+  {
+    "symbol": "ITX.MC",
+    "name": "Inditex"
+  },
+  {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz Group"
+  },
+  {
+    "symbol": "MC.PA",
+    "name": "LVMH Moët Hennessy Louis Vuitton"
+  },
+  {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re"
+  },
+  {
+    "symbol": "NDA-FI.HE",
+    "name": "Nordea"
+  },
+  {
+    "symbol": "NOKIA.HE",
+    "name": "Nokia"
+  },
+  {
+    "symbol": "OR.PA",
+    "name": "L'Oréal"
+  },
+  {
+    "symbol": "PRX.AS",
+    "name": "Prosus"
+  },
+  {
+    "symbol": "RACE.MI",
+    "name": "Ferrari"
+  },
+  {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall"
+  },
+  {
+    "symbol": "RMS.PA",
+    "name": "Hermès"
+  },
+  {
+    "symbol": "SAF.PA",
+    "name": "Safran"
+  },
+  {
+    "symbol": "SAN.MC",
+    "name": "Banco Santander"
+  },
+  {
+    "symbol": "SAN.PA",
+    "name": "Sanofi"
+  },
+  {
+    "symbol": "SAP.DE",
+    "name": "SAP"
+  },
+  {
+    "symbol": "SGO.PA",
+    "name": "Saint-Gobain"
+  },
+  {
+    "symbol": "SIE.DE",
+    "name": "Siemens"
+  },
+  {
+    "symbol": "SU.PA",
+    "name": "Schneider Electric"
+  },
+  {
+    "symbol": "TTE.PA",
+    "name": "TotalEnergies"
+  },
+  {
+    "symbol": "UCG.MI",
+    "name": "UniCredit"
+  }
+]

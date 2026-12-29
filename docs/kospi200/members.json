@@ -1,0 +1,802 @@
+[
+  {
+    "symbol": "000080",
+    "name": "HiteJinro"
+  },
+  {
+    "symbol": "000100",
+    "name": "Yuhan"
+  },
+  {
+    "symbol": "000120",
+    "name": "CJ Logistics"
+  },
+  {
+    "symbol": "000150",
+    "name": "Doosan"
+  },
+  {
+    "symbol": "000210",
+    "name": "DL"
+  },
+  {
+    "symbol": "000240",
+    "name": "Hankook & Company"
+  },
+  {
+    "symbol": "000270",
+    "name": "Kia"
+  },
+  {
+    "symbol": "000500",
+    "name": "Gaon Cable"
+  },
+  {
+    "symbol": "000660",
+    "name": "SK Hynix"
+  },
+  {
+    "symbol": "000720",
+    "name": "Hyundai E&C"
+  },
+  {
+    "symbol": "000810",
+    "name": "Samsung Fire & Marine"
+  },
+  {
+    "symbol": "000880",
+    "name": "Hanwha"
+  },
+  {
+    "symbol": "000990",
+    "name": "DB HiTek"
+  },
+  {
+    "symbol": "001040",
+    "name": "CJ"
+  },
+  {
+    "symbol": "001430",
+    "name": "Seah Besteel"
+  },
+  {
+    "symbol": "001440",
+    "name": "Taihan Cable & Solution"
+  },
+  {
+    "symbol": "001450",
+    "name": "Hyundai Marine & Fire"
+  },
+  {
+    "symbol": "001740",
+    "name": "SK Networks"
+  },
+  {
+    "symbol": "001800",
+    "name": "Orion Holdings"
+  },
+  {
+    "symbol": "002380",
+    "name": "KCC"
+  },
+  {
+    "symbol": "002790",
+    "name": "Amorepacific Holdings"
+  },
+  {
+    "symbol": "002840",
+    "name": "Miwon Commercial"
+  },
+  {
+    "symbol": "002960",
+    "name": "Hankook Shell Oil"
+  },
+  {
+    "symbol": "003030",
+    "name": "Seah Steel Holdings"
+  },
+  {
+    "symbol": "003090",
+    "name": "Daewoong"
+  },
+  {
+    "symbol": "003230",
+    "name": "Samyang Foods"
+  },
+  {
+    "symbol": "003240",
+    "name": "Taekwang Industrial"
+  },
+  {
+    "symbol": "003490",
+    "name": "Korean Air"
+  },
+  {
+    "symbol": "003550",
+    "name": "LG"
+  },
+  {
+    "symbol": "003670",
+    "name": "POSCO Future M"
+  },
+  {
+    "symbol": "004000",
+    "name": "Lotte Fine Chemical"
+  },
+  {
+    "symbol": "004020",
+    "name": "Hyundai Steel"
+  },
+  {
+    "symbol": "004170",
+    "name": "Shinsegae"
+  },
+  {
+    "symbol": "004370",
+    "name": "Nongshim"
+  },
+  {
+    "symbol": "004800",
+    "name": "Hyosung Corp"
+  },
+  {
+    "symbol": "004990",
+    "name": "Lotte"
+  },
+  {
+    "symbol": "005300",
+    "name": "Lotte Chilsung"
+  },
+  {
+    "symbol": "005380",
+    "name": "Hyundai Motor"
+  },
+  {
+    "symbol": "005440",
+    "name": "Hyundai GF Holdings"
+  },
+  {
+    "symbol": "005490",
+    "name": "POSCO"
+  },
+  {
+    "symbol": "005830",
+    "name": "DB Insurance"
+  },
+  {
+    "symbol": "005850",
+    "name": "SL"
+  },
+  {
+    "symbol": "005930",
+    "name": "Samsung Electronics"
+  },
+  {
+    "symbol": "005940",
+    "name": "NH Investment & Securities"
+  },
+  {
+    "symbol": "006040",
+    "name": "Dongwon Industries"
+  },
+  {
+    "symbol": "006110",
+    "name": "Sama Aluminium"
+  },
+  {
+    "symbol": "006260",
+    "name": "LS"
+  },
+  {
+    "symbol": "006280",
+    "name": "Green Cross"
+  },
+  {
+    "symbol": "006400",
+    "name": "Samsung SDI"
+  },
+  {
+    "symbol": "006800",
+    "name": "Mirae Asset Securities"
+  },
+  {
+    "symbol": "007070",
+    "name": "GS Retail"
+  },
+  {
+    "symbol": "007310",
+    "name": "Ottogi"
+  },
+  {
+    "symbol": "007340",
+    "name": "DN Automotive"
+  },
+  {
+    "symbol": "007660",
+    "name": "Isu Petasys"
+  },
+  {
+    "symbol": "008770",
+    "name": "Hotel Shilla"
+  },
+  {
+    "symbol": "008930",
+    "name": "Hanmi Science"
+  },
+  {
+    "symbol": "009150",
+    "name": "Samsung Electro-Mechanics"
+  },
+  {
+    "symbol": "009420",
+    "name": "Hanall Biopharma"
+  },
+  {
+    "symbol": "009540",
+    "name": "HD KSOE"
+  },
+  {
+    "symbol": "009830",
+    "name": "Hanwha Solutions"
+  },
+  {
+    "symbol": "009970",
+    "name": "Youngone Holdings"
+  },
+  {
+    "symbol": "010060",
+    "name": "OCI Holdings"
+  },
+  {
+    "symbol": "010120",
+    "name": "LS Electric"
+  },
+  {
+    "symbol": "010130",
+    "name": "Korea Zinc"
+  },
+  {
+    "symbol": "010140",
+    "name": "Samsung Heavy Industries"
+  },
+  {
+    "symbol": "010950",
+    "name": "S-Oil"
+  },
+  {
+    "symbol": "011070",
+    "name": "LG Innotek"
+  },
+  {
+    "symbol": "011170",
+    "name": "Lotte Chemical"
+  },
+  {
+    "symbol": "011200",
+    "name": "HMM"
+  },
+  {
+    "symbol": "011210",
+    "name": "Hyundai WIA"
+  },
+  {
+    "symbol": "011780",
+    "name": "Kumho Petrochemical"
+  },
+  {
+    "symbol": "011790",
+    "name": "SKC"
+  },
+  {
+    "symbol": "012330",
+    "name": "Hyundai Mobis"
+  },
+  {
+    "symbol": "012450",
+    "name": "Hanwha Aerospace"
+  },
+  {
+    "symbol": "0126Z0",
+    "name": "Samsung Epis"
+  },
+  {
+    "symbol": "012750",
+    "name": "S-1"
+  },
+  {
+    "symbol": "014680",
+    "name": "Hansol Chemical"
+  },
+  {
+    "symbol": "014820",
+    "name": "Dongwon Systems"
+  },
+  {
+    "symbol": "015760",
+    "name": "KEPCO"
+  },
+  {
+    "symbol": "016360",
+    "name": "Samsung Securities"
+  },
+  {
+    "symbol": "017670",
+    "name": "SK Telecom"
+  },
+  {
+    "symbol": "017800",
+    "name": "Hyundai Elevator"
+  },
+  {
+    "symbol": "017960",
+    "name": "Hankuk Carbon"
+  },
+  {
+    "symbol": "018260",
+    "name": "Samsung SDS"
+  },
+  {
+    "symbol": "018880",
+    "name": "Hanon Systems"
+  },
+  {
+    "symbol": "021240",
+    "name": "Coway"
+  },
+  {
+    "symbol": "022100",
+    "name": "POSCO DX"
+  },
+  {
+    "symbol": "023530",
+    "name": "Lotte Shopping"
+  },
+  {
+    "symbol": "024110",
+    "name": "Industrial Bank of Korea"
+  },
+  {
+    "symbol": "026960",
+    "name": "Dongsuh"
+  },
+  {
+    "symbol": "028050",
+    "name": "Samsung E&A"
+  },
+  {
+    "symbol": "028260",
+    "name": "Samsung C&T"
+  },
+  {
+    "symbol": "028670",
+    "name": "Pan Ocean"
+  },
+  {
+    "symbol": "029780",
+    "name": "Samsung Card"
+  },
+  {
+    "symbol": "030000",
+    "name": "Cheil Worldwide"
+  },
+  {
+    "symbol": "030200",
+    "name": "KT"
+  },
+  {
+    "symbol": "031210",
+    "name": "Seoul Guarantee Insurance"
+  },
+  {
+    "symbol": "032640",
+    "name": "LG Uplus"
+  },
+  {
+    "symbol": "032830",
+    "name": "Samsung Life"
+  },
+  {
+    "symbol": "033780",
+    "name": "KT&G"
+  },
+  {
+    "symbol": "034020",
+    "name": "Doosan Enerbility"
+  },
+  {
+    "symbol": "034220",
+    "name": "LG Display"
+  },
+  {
+    "symbol": "034230",
+    "name": "Paradise"
+  },
+  {
+    "symbol": "034730",
+    "name": "SK"
+  },
+  {
+    "symbol": "035250",
+    "name": "Kangwon Land"
+  },
+  {
+    "symbol": "035420",
+    "name": "Naver"
+  },
+  {
+    "symbol": "035720",
+    "name": "Kakao"
+  },
+  {
+    "symbol": "036460",
+    "name": "Korea Gas"
+  },
+  {
+    "symbol": "036570",
+    "name": "NC"
+  },
+  {
+    "symbol": "039490",
+    "name": "Kiwoom Securities"
+  },
+  {
+    "symbol": "042660",
+    "name": "Hanwha Ocean"
+  },
+  {
+    "symbol": "042700",
+    "name": "Hanmi Semiconductor"
+  },
+  {
+    "symbol": "047040",
+    "name": "Daewoo E&C"
+  },
+  {
+    "symbol": "047050",
+    "name": "POSCO International"
+  },
+  {
+    "symbol": "047810",
+    "name": "Korea Aerospace"
+  },
+  {
+    "symbol": "051600",
+    "name": "KEPCO KPS"
+  },
+  {
+    "symbol": "051900",
+    "name": "LG H&H"
+  },
+  {
+    "symbol": "051910",
+    "name": "LG Chem"
+  },
+  {
+    "symbol": "052690",
+    "name": "KEPCO E&C"
+  },
+  {
+    "symbol": "055550",
+    "name": "Shinhan Financial"
+  },
+  {
+    "symbol": "062040",
+    "name": "Sanil Electric"
+  },
+  {
+    "symbol": "064350",
+    "name": "Hyundai Rotem"
+  },
+  {
+    "symbol": "064400",
+    "name": "LG CNS"
+  },
+  {
+    "symbol": "066570",
+    "name": "LG Electronics"
+  },
+  {
+    "symbol": "066970",
+    "name": "L&F"
+  },
+  {
+    "symbol": "068270",
+    "name": "Celltrion"
+  },
+  {
+    "symbol": "069620",
+    "name": "Daewoong Pharmaceutical"
+  },
+  {
+    "symbol": "069960",
+    "name": "Hyundai Department Store"
+  },
+  {
+    "symbol": "071050",
+    "name": "Korea Investment"
+  },
+  {
+    "symbol": "071970",
+    "name": "HD Hyundai Marine Engine"
+  },
+  {
+    "symbol": "073240",
+    "name": "Kumho Tire"
+  },
+  {
+    "symbol": "078930",
+    "name": "GS"
+  },
+  {
+    "symbol": "079550",
+    "name": "LIG Nex1"
+  },
+  {
+    "symbol": "081660",
+    "name": "Misto"
+  },
+  {
+    "symbol": "082740",
+    "name": "Hanwha Engine"
+  },
+  {
+    "symbol": "086280",
+    "name": "Hyundai Glovis"
+  },
+  {
+    "symbol": "086790",
+    "name": "Hana Financial"
+  },
+  {
+    "symbol": "088350",
+    "name": "Hanwha Life"
+  },
+  {
+    "symbol": "090430",
+    "name": "Amorepacific"
+  },
+  {
+    "symbol": "093370",
+    "name": "Foosung"
+  },
+  {
+    "symbol": "096770",
+    "name": "SK Innovation"
+  },
+  {
+    "symbol": "097950",
+    "name": "CJ CheilJedang"
+  },
+  {
+    "symbol": "103140",
+    "name": "Poongsan"
+  },
+  {
+    "symbol": "103590",
+    "name": "Iljin Electric"
+  },
+  {
+    "symbol": "105560",
+    "name": "KB Financial"
+  },
+  {
+    "symbol": "111770",
+    "name": "Youngone"
+  },
+  {
+    "symbol": "112610",
+    "name": "CS Wind"
+  },
+  {
+    "symbol": "120110",
+    "name": "Kolon Industries"
+  },
+  {
+    "symbol": "128940",
+    "name": "Hanmi Pharm"
+  },
+  {
+    "symbol": "137310",
+    "name": "SD Biosensor"
+  },
+  {
+    "symbol": "138040",
+    "name": "Meritz Financial"
+  },
+  {
+    "symbol": "138930",
+    "name": "BNK Financial"
+  },
+  {
+    "symbol": "139130",
+    "name": "IM Financial"
+  },
+  {
+    "symbol": "139480",
+    "name": "Emart"
+  },
+  {
+    "symbol": "161390",
+    "name": "Hankook"
+  },
+  {
+    "symbol": "161890",
+    "name": "Kolmar Korea"
+  },
+  {
+    "symbol": "175330",
+    "name": "JB Financial"
+  },
+  {
+    "symbol": "178920",
+    "name": "PI Advanced Materials"
+  },
+  {
+    "symbol": "180640",
+    "name": "Hanjin KAL"
+  },
+  {
+    "symbol": "185750",
+    "name": "Chong Kun Dang"
+  },
+  {
+    "symbol": "192080",
+    "name": "DoubleU Games"
+  },
+  {
+    "symbol": "192820",
+    "name": "Cosmax"
+  },
+  {
+    "symbol": "204320",
+    "name": "HL Mando"
+  },
+  {
+    "symbol": "207940",
+    "name": "Samsung Biologics"
+  },
+  {
+    "symbol": "241560",
+    "name": "Doosan Bobcat"
+  },
+  {
+    "symbol": "251270",
+    "name": "Netmarble"
+  },
+  {
+    "symbol": "259960",
+    "name": "Krafton"
+  },
+  {
+    "symbol": "267250",
+    "name": "HD Hyundai"
+  },
+  {
+    "symbol": "267260",
+    "name": "HD Hyundai Electric"
+  },
+  {
+    "symbol": "267270",
+    "name": "HD Construction Equipment"
+  },
+  {
+    "symbol": "268280",
+    "name": "Miwon Specialty Chemical"
+  },
+  {
+    "symbol": "271560",
+    "name": "Orion"
+  },
+  {
+    "symbol": "272210",
+    "name": "Hanwha Systems"
+  },
+  {
+    "symbol": "278470",
+    "name": "APR"
+  },
+  {
+    "symbol": "280360",
+    "name": "Lotte Wellfood"
+  },
+  {
+    "symbol": "282330",
+    "name": "BGF Retail"
+  },
+  {
+    "symbol": "285130",
+    "name": "SK Chemicals"
+  },
+  {
+    "symbol": "298020",
+    "name": "Hyosung TNC"
+  },
+  {
+    "symbol": "298040",
+    "name": "Hyosung Heavy Industries"
+  },
+  {
+    "symbol": "298050",
+    "name": "HS Hyosung Advanced Materials"
+  },
+  {
+    "symbol": "300720",
+    "name": "Hanil Cement"
+  },
+  {
+    "symbol": "302440",
+    "name": "SK Bioscience"
+  },
+  {
+    "symbol": "307950",
+    "name": "Hyundai AutoEver"
+  },
+  {
+    "symbol": "316140",
+    "name": "Woori Financial"
+  },
+  {
+    "symbol": "323410",
+    "name": "KakaoBank"
+  },
+  {
+    "symbol": "326030",
+    "name": "SK Biopharm"
+  },
+  {
+    "symbol": "329180",
+    "name": "HD Hyundai Heavy Industries"
+  },
+  {
+    "symbol": "336260",
+    "name": "Doosan Fuel Cell"
+  },
+  {
+    "symbol": "352820",
+    "name": "Hybe"
+  },
+  {
+    "symbol": "353200",
+    "name": "Daeduck Electronics"
+  },
+  {
+    "symbol": "373220",
+    "name": "LG Energy Solution"
+  },
+  {
+    "symbol": "375500",
+    "name": "DL E&C"
+  },
+  {
+    "symbol": "377300",
+    "name": "KakaoPay"
+  },
+  {
+    "symbol": "383220",
+    "name": "F&F"
+  },
+  {
+    "symbol": "402340",
+    "name": "SK Square"
+  },
+  {
+    "symbol": "443060",
+    "name": "HD Hyundai Marine Solution"
+  },
+  {
+    "symbol": "450080",
+    "name": "Ecopro Materials"
+  },
+  {
+    "symbol": "454910",
+    "name": "Doosan Robotics"
+  },
+  {
+    "symbol": "457190",
+    "name": "Isu Specialty Chemical"
+  },
+  {
+    "symbol": "483650",
+    "name": "d'Alba Global"
+  }
+]

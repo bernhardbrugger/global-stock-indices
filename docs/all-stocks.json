@@ -1,0 +1,8626 @@
+[
+  {
+    "symbol": "AAMI",
+    "name": "Acadian Asset Management Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AAP",
+    "name": "Advance Auto Parts, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AAT",
+    "name": "American Assets Trust",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ABCB",
+    "name": "Ameris Bancorp",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ABG",
+    "name": "Asbury Automotive Group",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ABM",
+    "name": "ABM Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ACAD",
+    "name": "Acadia Pharmaceuticals",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ACHC",
+    "name": "Acadia Healthcare",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ACIW",
+    "name": "ACI Worldwide",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ACLS",
+    "name": "Axcelis Technologies, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ACMR",
+    "name": "ACM Research, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ACT",
+    "name": "Enact Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ADAM",
+    "name": "Adamas Trust, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ADEA",
+    "name": "Adeia, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ADIG",
+    "name": "ADI Global Distribution",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ADMA",
+    "name": "ADMA Biologics, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ADNT",
+    "name": "Adient",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ADT",
+    "name": "ADT Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ADUS",
+    "name": "Addus HomeCare Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AEO",
+    "name": "American Eagle Outfitters",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AESI",
+    "name": "Atlas Energy Solutions, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AGNT",
+    "name": "eXp World Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AGO",
+    "name": "Assured Guaranty Ltd.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AGX",
+    "name": "Argan, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AGYS",
+    "name": "Agilysys, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AHCO",
+    "name": "AdaptHealth Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AIN",
+    "name": "Albany International Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AIR",
+    "name": "AAR Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AKR",
+    "name": "Acadia Realty Trust",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ALG",
+    "name": "Alamo Group",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ALGT",
+    "name": "Allegiant Travel Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ALHC",
+    "name": "Alignment Healthcare, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ALKS",
+    "name": "Alkermes plc",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ALRM",
+    "name": "Alarm.Com, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AMN",
+    "name": "Amn Healthcare Services, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AMPH",
+    "name": "Amphstar Pharmaceuticals, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AMR",
+    "name": "Alpha Metallurgical Resources, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AMRX",
+    "name": "Amneal Pharmaceuticals",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AMSF",
+    "name": "Amerisafe, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AMTM",
+    "name": "Amentum",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ANDE",
+    "name": "The Andersons, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ANIP",
+    "name": "ANI Pharmaceuticals, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AORT",
+    "name": "Artivion",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AOSL",
+    "name": "Alpha and Omega Semiconductor, Ltd.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "APAM",
+    "name": "Artisan Partners Asset Management, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "APLE",
+    "name": "Apple Hospitality REIT, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "APOG",
+    "name": "Apogee Enterprises, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ARCB",
+    "name": "ArcBest Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ARLO",
+    "name": "Arlo Technologies",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AROC",
+    "name": "Archrock, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ARR",
+    "name": "Armour Residential REIT",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ASO",
+    "name": "Academy Sports + Outdoors",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ASTE",
+    "name": "Astec Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ASTH",
+    "name": "Astrana Health, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ATEN",
+    "name": "A10 Networks, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ATMU",
+    "name": "Atmus Filtration Technologies Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AUB",
+    "name": "Atlantic Union Bankshares, Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AVA",
+    "name": "Avista Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AVPT",
+    "name": "AvePoint",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AWI",
+    "name": "Armstrong World Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AWR",
+    "name": "American States Water Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AX",
+    "name": "Axos Financial, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AZTA",
+    "name": "Azenta, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "AZZ",
+    "name": "AZZ, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BANC",
+    "name": "Banc Of California, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BANF",
+    "name": "Bancfirst Corp",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BANR",
+    "name": "Banner Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BBT",
+    "name": "Beacon Financial Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BCC",
+    "name": "Boise Cascade",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BCPC",
+    "name": "Balchem Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BFAM",
+    "name": "Bright Horizons Family Solutions Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BFH",
+    "name": "Bread Financial Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BFS",
+    "name": "Saul Centers, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BGC",
+    "name": "BGC Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BHE",
+    "name": "Benchmark Electronics, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BJRI",
+    "name": "BJ's Restaurants, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BKE",
+    "name": "The Buckle, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BKU",
+    "name": "BankUnited, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BL",
+    "name": "BlackLine Systems, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BLKB",
+    "name": "Blackbaud",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BMI",
+    "name": "Badger Meter, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BNL",
+    "name": "Broadstone Net Lease, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BOH",
+    "name": "Bank of Hawaii",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BOOT",
+    "name": "Boot Barn Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BOX",
+    "name": "Box, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BRC",
+    "name": "Brady Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BTU",
+    "name": "Peabody Energy, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "BXMT",
+    "name": "Blackstone Mortgage Trust, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CACC",
+    "name": "Credit Acceptance",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CAG",
+    "name": "Conagra Brands",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CAKE",
+    "name": "The Cheesecake Factory, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CALM",
+    "name": "Cal-Maine Foods, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CALX",
+    "name": "Calix",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CALY",
+    "name": "Callaway Golf Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CARG",
+    "name": "CarGurus",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CASH",
+    "name": "Pathward Financial, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CATY",
+    "name": "Cathay General Bancorp",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CBRL",
+    "name": "Cracker Barrel",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CBU",
+    "name": "Community Bank System, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CC",
+    "name": "Chemours",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CCOI",
+    "name": "Cogent Communications Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CCS",
+    "name": "Century Communities, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CE",
+    "name": "Celanese",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CENT",
+    "name": "Central Garden & Pet Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CENTA",
+    "name": "Central Garden & Pet Company (Class A)",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CENX",
+    "name": "Century Aluminum Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CERT",
+    "name": "Certara, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CFFN",
+    "name": "Capitol Federal Savings Bank",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CHCO",
+    "name": "City Holding Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CHEF",
+    "name": "Chefs' Warehouse, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CLSK",
+    "name": "CleanSpark, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CNK",
+    "name": "Cinemark Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CNMD",
+    "name": "CONMED Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CNR",
+    "name": "Core Natural Resources, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CNS",
+    "name": "Cohen & Steers, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CNXC",
+    "name": "Concentrix",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CNXN",
+    "name": "PC Connection, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "COCO",
+    "name": "The Vita Coco Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "COHU",
+    "name": "Cohu, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "COLL",
+    "name": "Collegium Pharmaceutical, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CON",
+    "name": "Concentra Group Holdings Parent, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CORT",
+    "name": "Corcept Therapeutics Incorporated",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "COTY",
+    "name": "Coty",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CPB",
+    "name": "The Campbell's Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CPF",
+    "name": "Central Pacific Financial Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CPK",
+    "name": "Chesapeake Utilities Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CRC",
+    "name": "California Resources Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CRGY",
+    "name": "Crescent Energy Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CRI",
+    "name": "Carter's, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CRK",
+    "name": "Comstock Resources, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CRSR",
+    "name": "Corsair Gaming",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CRVL",
+    "name": "CorVel Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CSR",
+    "name": "Centerspace Trust",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CSW",
+    "name": "CSW Industrials, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CTS",
+    "name": "CTS Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CUBI",
+    "name": "Customers Bancorp, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CURB",
+    "name": "Curbline Properties Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CVBF",
+    "name": "CVB Financial Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CVCO",
+    "name": "Cavco Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CVI",
+    "name": "CVR Energy, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CVSA",
+    "name": "Covista Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CWEN",
+    "name": "Clearway Energy, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CWK",
+    "name": "Cushman & Wakefield plc",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CWST",
+    "name": "Casella Waste Systems, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CWT",
+    "name": "California Water Service Group",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CXM",
+    "name": "Sprinklr, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CXW",
+    "name": "CoreCivic",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "CZR",
+    "name": "Caesars Entertainment",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DAN",
+    "name": "Dana Incorporated",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DAVE",
+    "name": "Dave, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DBD",
+    "name": "Diebold Nixdorf",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DCH",
+    "name": "Dauch Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DCOM",
+    "name": "Dime Community Bancshares, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DEA",
+    "name": "Easterly Government Properties, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DEI",
+    "name": "Douglas Emmett",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DFH",
+    "name": "Dream Finders Homes, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DFIN",
+    "name": "Donnelley Financial Solutions, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DGII",
+    "name": "Digi International Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DIOD",
+    "name": "Diodes Incorporated",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DLX",
+    "name": "Deluxe Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DMC",
+    "name": "Del Monte Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DNOW",
+    "name": "NOW Inc",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DORM",
+    "name": "Dorman Products, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DRH",
+    "name": "DiamondRock Hospitality Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DV",
+    "name": "DoubleVerify Holdings Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DXC",
+    "name": "DXC Technology",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "DXPE",
+    "name": "DXP Enterprises, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EAT",
+    "name": "Brinker International, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EBC",
+    "name": "Eastern Bankshares, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ECG",
+    "name": "Everus Construction Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ECPG",
+    "name": "Encore Capital Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EFC",
+    "name": "Ellington Financial, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EFOR",
+    "name": "Everforth Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EGBN",
+    "name": "Eagle Bancorp Inc",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EIG",
+    "name": "Employers Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EMN",
+    "name": "Eastman Chemical Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ENOV",
+    "name": "Enovis",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ENPH",
+    "name": "Enphase Energy",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ENR",
+    "name": "Energizer",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ENVA",
+    "name": "Enova International, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EPAC",
+    "name": "Enerpac Tool Group",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EPAM",
+    "name": "EPAM Systems",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EPC",
+    "name": "Edgewell Personal Care",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EPRT",
+    "name": "Essential Properties Realty Trust, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ESE",
+    "name": "ESCO Technologies Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ESI",
+    "name": "Element Solutions",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ETSY",
+    "name": "Etsy",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EVTC",
+    "name": "EVERTEC, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EXTR",
+    "name": "Extreme Networks, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EYE",
+    "name": "National Vision Holdings",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "EZPW",
+    "name": "EZCORP, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FA",
+    "name": "First Advantage Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FBK",
+    "name": "FB Financial Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FBNC",
+    "name": "First Bancorp (Southern Pines NC)",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FBP",
+    "name": "First BanCorp (Puerto Rico)",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FBRT",
+    "name": "Franklin BSP Realty Trust, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FCF",
+    "name": "First Commonwealth Financial, Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FCPT",
+    "name": "Four Corners Property Trust, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FELE",
+    "name": "Franklin Electric",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FFBC",
+    "name": "First Financial Bancorp",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FG",
+    "name": "F&G Annuities & Life, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FHB",
+    "name": "First Hawaiian, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FIBK",
+    "name": "First Interstate BancSystem, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FIVN",
+    "name": "Five9, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FIZZ",
+    "name": "National Beverage Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FLO",
+    "name": "Flowers Foods",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FMC",
+    "name": "FMC Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FOXF",
+    "name": "Fox Factory",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FRPT",
+    "name": "Freshpet",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FRSH",
+    "name": "Freshworks",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FSS",
+    "name": "Federal Signal Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FTDR",
+    "name": "Frontdoor, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FTRE",
+    "name": "Fortrea",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FUL",
+    "name": "H.B. Fuller Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FULT",
+    "name": "Fulton Financial Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "FUN",
+    "name": "Six Flags",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GBX",
+    "name": "The Greenbrier Companies, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GEO",
+    "name": "GEO Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GFF",
+    "name": "Griffon Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GIII",
+    "name": "G-III Apparel Group, Ltd.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GNL",
+    "name": "Global Net Lease, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GNW",
+    "name": "Genworth Financial, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GO",
+    "name": "Grocery Outlet",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GOLF",
+    "name": "Acushnet Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GPI",
+    "name": "Group 1 Automotive, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GPOR",
+    "name": "Gulfport Energy Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GRBK",
+    "name": "Green Brick Partners, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GSHD",
+    "name": "Goosehead Insurance, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GT",
+    "name": "Goodyear Tire and Rubber Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GTES",
+    "name": "Gates Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GTM",
+    "name": "ZoomInfo",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GTY",
+    "name": "Getty Realty Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "GVA",
+    "name": "Granite Construction, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HAFC",
+    "name": "Hanmi Financial Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HASI",
+    "name": "Hannon Armstrong Sustainable Infrastructure Capital, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HAYW",
+    "name": "Hayward Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HCC",
+    "name": "Warrior Met Coal, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HCI",
+    "name": "HCI Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HCSG",
+    "name": "Healthcare Services Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HE",
+    "name": "Hawaiian Electric Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HFWA",
+    "name": "Heritage Financial Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HHH",
+    "name": "Howard Hughes Holdings",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HIW",
+    "name": "Highwoods Properties",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HLIT",
+    "name": "Harmonic Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HLX",
+    "name": "Helix Energy Solutions Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HMN",
+    "name": "Horace Mann Educators Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HNI",
+    "name": "HNI Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HOPE",
+    "name": "Hope Bancorp, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HP",
+    "name": "Helmerich & Payne, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HRMY",
+    "name": "Harmony Biosciences Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HSTM",
+    "name": "HealthStream, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HTH",
+    "name": "Hilltop Holdings Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HTLD",
+    "name": "Heartland Express, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HTO",
+    "name": "H2O America",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HUBG",
+    "name": "Hub Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HURN",
+    "name": "Huron Consulting Group",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HWKN",
+    "name": "Hawkins, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "HZO",
+    "name": "MarineMax, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "IART",
+    "name": "Integra Lifesciences Holdings",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "IBP",
+    "name": "Installed Building Products, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ICHR",
+    "name": "Ichor Holdings, Ltd.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ICUI",
+    "name": "ICU Medical",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "IIPR",
+    "name": "Innovative Industrial Properties, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "INDB",
+    "name": "Independent Bank Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "INGM",
+    "name": "Ingram Micro Holding Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "INSP",
+    "name": "Inspire Medical Systems, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "INSW",
+    "name": "International Seaways, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "INVA",
+    "name": "Innoviva, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "INVX",
+    "name": "Innovex International, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "IOSP",
+    "name": "Innospec, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "IPAR",
+    "name": "Inter Parfums, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "IRDM",
+    "name": "Iridium Communications",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ITGR",
+    "name": "Integer Holdings Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ITRI",
+    "name": "Itron, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "IVT",
+    "name": "InvenTrust Properties",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "JBGS",
+    "name": "JBG Smith",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "JBLU",
+    "name": "JetBlue",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "JBSS",
+    "name": "John B. Sanfilippo & Son, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "JBTM",
+    "name": "JBT Marel Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "JJSF",
+    "name": "J&J Snack Foods Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "JOE",
+    "name": "St. Joe Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "JXN",
+    "name": "Jackson Financial, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KAI",
+    "name": "Kadant Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KALU",
+    "name": "Kaiser Aluminum Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KFY",
+    "name": "Korn/Ferry International",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KGS",
+    "name": "Kodiak Gas Services, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KLIC",
+    "name": "Kulicke and Soffa Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KMPR",
+    "name": "Kemper Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KMT",
+    "name": "Kennametal",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KMX",
+    "name": "CarMax, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KN",
+    "name": "Knowles Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KNTK",
+    "name": "Kinetik Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KOP",
+    "name": "Koppers Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KRMN",
+    "name": "Karman Holdings",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KSS",
+    "name": "Kohl's Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KTB",
+    "name": "Kontoor Brands",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "KWR",
+    "name": "Quaker Chemical Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LAUR",
+    "name": "Laureate Education, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LAZ",
+    "name": "Lazard",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LBRT",
+    "name": "Liberty Energy, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LCII",
+    "name": "LCI Industries",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LEU",
+    "name": "Centrus Energy Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LFST",
+    "name": "Lifestance Health",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LGIH",
+    "name": "LGI Homes",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LGND",
+    "name": "Ligand Pharmaceuticals, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LIF",
+    "name": "Life360",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LKFN",
+    "name": "Lakeland Financial",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LKQ",
+    "name": "LKQ Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LMAT",
+    "name": "LeMaitre Vascular",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LNC",
+    "name": "Lincoln Financial",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LNN",
+    "name": "Lindsay Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LOAR",
+    "name": "Loar Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LPG",
+    "name": "Dorian LPG Ltd.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LQDA",
+    "name": "Liquidia Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LQDT",
+    "name": "Liquidity Services, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LRN",
+    "name": "Stride, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LTC",
+    "name": "LTC Properties, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LTH",
+    "name": "Life Time Group Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LUMN",
+    "name": "Lumen Technologies",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LW",
+    "name": "Lamb Weston",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LYFT",
+    "name": "Lyft, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LZ",
+    "name": "LegalZoom.com, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "LZB",
+    "name": "La-Z-Boy, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MAC",
+    "name": "Macerich",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MAN",
+    "name": "ManpowerGroup",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MARA",
+    "name": "MARA Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MATW",
+    "name": "Matthews International Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MATX",
+    "name": "Matson, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MBC",
+    "name": "MasterBrand, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MBGL",
+    "name": "Mobility Global, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MBIN",
+    "name": "Merchants Bancorp",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MC",
+    "name": "Moelis & Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MCRI",
+    "name": "Monarch Casino & Resort, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MCY",
+    "name": "Mercury General",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MD",
+    "name": "Pediatrix Medical Group",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MDU",
+    "name": "MDU Resources Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MFP",
+    "name": "Midera Food Processing, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MGEE",
+    "name": "MGE Energy, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MGRC",
+    "name": "McGrath RentCorp",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MGY",
+    "name": "Magnolia Oil & Gas, Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MHK",
+    "name": "Mohawk Industries",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MHO",
+    "name": "M/I Homes, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MIR",
+    "name": "Mirion Technologies, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MKTX",
+    "name": "MarketAxess",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MLKN",
+    "name": "MillerKnoll, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MMI",
+    "name": "Marcus & Millichap, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MMSI",
+    "name": "Merit Medical Systems, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MPT",
+    "name": "Medical Properties Trust",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MRCY",
+    "name": "Mercury Systems",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MRP",
+    "name": "Millrose Properties, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MRTN",
+    "name": "Marten Transport, Ltd.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MSEX",
+    "name": "Middlesex Water Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MSGK",
+    "name": "MSG Knickerbockers Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MSGR",
+    "name": "MSG Rangers Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MTCH",
+    "name": "Match Group",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MTH",
+    "name": "Meritage Homes Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MTRN",
+    "name": "Materion Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MTUS",
+    "name": "Metallus Inc",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MTX",
+    "name": "Minerals Technologies",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MWA",
+    "name": "Mueller Water Products",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MXL",
+    "name": "MaxLinear, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "MYRG",
+    "name": "MYR Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NABL",
+    "name": "N-able, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NATL",
+    "name": "NCR Atleos",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NAVI",
+    "name": "Navient",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NBHC",
+    "name": "National Bank Holdings Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NBTB",
+    "name": "NBT Bancorp, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NE",
+    "name": "Noble Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NEO",
+    "name": "NeoGenomics Laboratories, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NEOG",
+    "name": "Neogen",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NGVT",
+    "name": "Ingevity, Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NHC",
+    "name": "National Healthcare, Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NHI",
+    "name": "National Health Investors, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NIC",
+    "name": "Nicolet Bankshares",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NMIH",
+    "name": "NMI Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NOG",
+    "name": "Northern Oil and Gas, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NPK",
+    "name": "National Presto Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NPO",
+    "name": "EnPro Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NSIT",
+    "name": "Insight Enterprises, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NSP",
+    "name": "Insperity",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NSSC",
+    "name": "Napco Security Technologies",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NTCT",
+    "name": "NETSCOUT Systems, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NTST",
+    "name": "NETSTREIT Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NWBI",
+    "name": "Northwest Bancshares, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NWL",
+    "name": "Newell Brands",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NWN",
+    "name": "NW Natural",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NX",
+    "name": "Quanex Building Products Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "NXRT",
+    "name": "NexPoint Residential Trust, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OFG",
+    "name": "OFG Bancorp",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OGN",
+    "name": "Organon & Co.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OI",
+    "name": "O-I Glass, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OII",
+    "name": "Oceaneering International, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OLN",
+    "name": "Olin Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OMCL",
+    "name": "Omnicell",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OPLN",
+    "name": "OPENLANE, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OSIS",
+    "name": "OSI Systems, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OSW",
+    "name": "OneSpaWorld Holdings Limited",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OTTR",
+    "name": "Otter Tail Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "OUT",
+    "name": "Outfront Media",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PAHC",
+    "name": "Phibro Animal Health",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PARR",
+    "name": "Par Pacific Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PATK",
+    "name": "Patrick Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PAYC",
+    "name": "Paycom",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PAYO",
+    "name": "Payoneer Global Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PBH",
+    "name": "Prestige Consumer Healthcare",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PBI",
+    "name": "Pitney Bowes, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PDFS",
+    "name": "PDF Solutions, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PEB",
+    "name": "Pebblebrook Hotel Trust",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PECO",
+    "name": "Phillips Edison & Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PENG",
+    "name": "Penguin Solutions, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PENN",
+    "name": "Penn Entertainment",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PFBC",
+    "name": "Preferred Bank",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PFS",
+    "name": "Provident Financial Services, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PGNY",
+    "name": "Progyny, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PHIN",
+    "name": "PHINIA, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PI",
+    "name": "Impinj, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PIPR",
+    "name": "Piper Sandler Companies",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PJT",
+    "name": "PJT Partners, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PLAB",
+    "name": "Photronics, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PLMR",
+    "name": "Palomar Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PLUS",
+    "name": "ePlus, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PLXS",
+    "name": "Plexus Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PMT",
+    "name": "PennyMac Mortgage Investment Trust",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "POOL",
+    "name": "Pool Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "POWI",
+    "name": "Power Integrations",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "POWL",
+    "name": "Powell Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PPLI",
+    "name": "People Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PRDO",
+    "name": "Perdoceo Education Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PRG",
+    "name": "PROG Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PRGO",
+    "name": "Perrigo",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PRGS",
+    "name": "Progress Software Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PRIM",
+    "name": "Primoris Services Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PRK",
+    "name": "Park National Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PRKS",
+    "name": "United Parks & Resorts",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PRLB",
+    "name": "Protolabs",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PRSU",
+    "name": "Pursuit Attractions & Hospitality, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PRVA",
+    "name": "Privia Health Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PSMT",
+    "name": "PriceSmart",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PTCT",
+    "name": "PTC Therapeutics, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PTEN",
+    "name": "Patterson-UTI Energy, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PTGX",
+    "name": "Protagonist Therapeutics, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PTON",
+    "name": "Peloton Interactive, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "PZZA",
+    "name": "Papa John's Pizza",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "QDEL",
+    "name": "QuidelOrtho",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "QNST",
+    "name": "QuinStreet, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "QTWO",
+    "name": "Q2 Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RAL",
+    "name": "Ralliant Corp",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RCUS",
+    "name": "Arcus Biosciences, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RDN",
+    "name": "Radian Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RDNT",
+    "name": "RadNet, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RELY",
+    "name": "Remitly",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RES",
+    "name": "RPC, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "REX",
+    "name": "REX American Resources Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "REYN",
+    "name": "Reynolds Consumer Products",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "REZI",
+    "name": "Resideo Technologies, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RHI",
+    "name": "Robert Half",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RHP",
+    "name": "Ryman Hospitality Properties",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RITM",
+    "name": "Rithm Capital",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RNG",
+    "name": "RingCentral, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RNST",
+    "name": "Renasant Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ROAD",
+    "name": "Construction Partners, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ROCK",
+    "name": "Gibraltar Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ROG",
+    "name": "Rogers Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RRR",
+    "name": "Red Rock Resorts, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RSI",
+    "name": "Rush Street Interactive, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RUN",
+    "name": "Sunrun",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RUSHA",
+    "name": "Rush Enterprises (Class A)",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RUSHB",
+    "name": "Rush Enterprises (Class B)",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "RXO",
+    "name": "RXO, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SABR",
+    "name": "Sabre",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SAFE",
+    "name": "Safehold, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SAFT",
+    "name": "Safety Insurance Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SAH",
+    "name": "Sonic Automotive, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SBCF",
+    "name": "Seacoast Banking Corporation of Florida",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SBH",
+    "name": "Sally Beauty Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SBSI",
+    "name": "Southside Bancshares, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SCHL",
+    "name": "Scholastic Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SCL",
+    "name": "Stepan Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SCSC",
+    "name": "ScanSource, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SDGR",
+    "name": "Schrödinger, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SEDG",
+    "name": "SolarEdge",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SEI",
+    "name": "Solaris Energy Infrastructure, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SEZL",
+    "name": "Sezzle",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SFBS",
+    "name": "ServisFirst Bancshares, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SFNC",
+    "name": "Simmons First National Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SHAK",
+    "name": "Shake Shack, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SHEN",
+    "name": "Shenandoah Telecommunications Co",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SHO",
+    "name": "Sunstone Hotel Investors, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SHOO",
+    "name": "Steven Madden, Ltd.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SIG",
+    "name": "Signet Jewelers",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SKT",
+    "name": "Tanger Factory Outlet Centers, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SKY",
+    "name": "Champion Homes, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SKYW",
+    "name": "SkyWest, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SLG",
+    "name": "SL Green Realty",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SLVM",
+    "name": "Sylvamo Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SM",
+    "name": "SM Energy Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SMP",
+    "name": "Standard Motor Products, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SMPL",
+    "name": "Simply Good Foods Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SNDR",
+    "name": "Schneider National",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SNEX",
+    "name": "StoneX Group Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SONO",
+    "name": "Sonos, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SPHR",
+    "name": "Sphere Entertainment",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SPNT",
+    "name": "SiriusPoint Ltd.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SPSC",
+    "name": "SPS Commerce, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SRPT",
+    "name": "Sarepta Therapeutics",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "STAA",
+    "name": "STAAR Surgical Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "STBA",
+    "name": "S&T Bancorp, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "STC",
+    "name": "Stewart Information Services Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "STEP",
+    "name": "StepStone Group",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "STRA",
+    "name": "Strategic Education, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SUPN",
+    "name": "Supernus, Inc",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SXI",
+    "name": "Standex International Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "SXT",
+    "name": "Sensient Technologies",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TALO",
+    "name": "Talos Energy, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TBBK",
+    "name": "The Bancorp, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TDC",
+    "name": "Teradata",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TDS",
+    "name": "Telephone and Data Systems, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TDW",
+    "name": "Tidewater, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TENB",
+    "name": "Tenable, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TFIN",
+    "name": "Triumph Bancorp, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TFX",
+    "name": "Teleflex",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TGTX",
+    "name": "TG Therapeutics, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "THRM",
+    "name": "Gentherm Incorporated",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TILE",
+    "name": "Interface, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TMDX",
+    "name": "TransMedics Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TMP",
+    "name": "Tompkins Financial Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TNC",
+    "name": "Tennant Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TNDM",
+    "name": "Tandem Diabetes Care",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TPC",
+    "name": "Tutor Perini Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TR",
+    "name": "Tootsie Roll Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TRIP",
+    "name": "TripAdvisor",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TRMK",
+    "name": "Trustmark Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TRN",
+    "name": "Trinity Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TRNO",
+    "name": "Terreno Realty Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TRST",
+    "name": "TrustCo Bank Corp NY",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "TRUP",
+    "name": "Trupanion",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UA",
+    "name": "Under Armour (Class C)",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UAA",
+    "name": "Under Armour (Class A)",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UCB",
+    "name": "United Community Banks, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UCTT",
+    "name": "Ultra Clean Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UE",
+    "name": "Urban Edge Properties",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UFCS",
+    "name": "United Fire Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UFPT",
+    "name": "UFP Technologies, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UNF",
+    "name": "UniFirst Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UNFI",
+    "name": "United Natural Foods Inc",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UNIT",
+    "name": "Uniti Group",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UPBD",
+    "name": "Upbound Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UPWK",
+    "name": "Upwork, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "URBN",
+    "name": "Urban Outfitters, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "USLM",
+    "name": "United States Lime & Minerals, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "USPH",
+    "name": "U.S. Physical Therapy, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UTI",
+    "name": "Universal Technical Institute",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UTL",
+    "name": "Unitil Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "UVV",
+    "name": "Universal Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VAC",
+    "name": "Marriott Vacations Worldwide",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VCEL",
+    "name": "Vericel",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VCTR",
+    "name": "Victory Capital Holdings, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VCYT",
+    "name": "Veracyte, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VECO",
+    "name": "Veeco Instruments Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VGNT",
+    "name": "Versigent PLC",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VIR",
+    "name": "Vir Biotechnology, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VIRT",
+    "name": "Virtu Financial, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VRRM",
+    "name": "Verra Mobility Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VRTS",
+    "name": "Virtus Investment Partners, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VSAT",
+    "name": "Viasat, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VSEC",
+    "name": "VSE Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VSH",
+    "name": "Vishay Intertechnology",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VSNT",
+    "name": "Versant Media Group, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VSTS",
+    "name": "Vestis",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VSXY",
+    "name": "Victoria's Secret",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VTOL",
+    "name": "Bristow Group Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VVX",
+    "name": "V2X, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "VYX",
+    "name": "NCR Voyix",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WABC",
+    "name": "Westamerica Bank",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WAFD",
+    "name": "WaFd, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WAY",
+    "name": "Waystar Holding Corp",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WD",
+    "name": "Walker & Dunlop, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WDFC",
+    "name": "WD-40 Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WEN",
+    "name": "The Wendy's Company",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WERN",
+    "name": "Werner Enterprises",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WGO",
+    "name": "Winnebago Industries, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WHD",
+    "name": "Cactus, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WINA",
+    "name": "Winmark",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WK",
+    "name": "Workiva",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WKC",
+    "name": "World Kinect Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WLY",
+    "name": "John Wiley & Sons",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WOR",
+    "name": "Worthington Enterprises",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WRBY",
+    "name": "Warby Parker",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WRLD",
+    "name": "World Acceptance Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WS",
+    "name": "Worthington Steel",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WSBC",
+    "name": "WesBanco",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WSC",
+    "name": "WillScot Holdings Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WSFS",
+    "name": "WSFS Financial Corporation",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WT",
+    "name": "WisdomTree Investments, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WU",
+    "name": "Western Union",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "WWW",
+    "name": "Wolverine World Wide, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "XHR",
+    "name": "Xenia Hotels & Resorts, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "XNCR",
+    "name": "Xencor Inc",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "XPEL",
+    "name": "XPEL, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "YELP",
+    "name": "Yelp, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "YOU",
+    "name": "Clear Secure, Inc.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ZD",
+    "name": "Ziff Davis",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ZWS",
+    "name": "Zurn Elkay Water Solutions Corp.",
+    "market": "US",
+    "indices": [
+      "sp600"
+    ]
+  },
+  {
+    "symbol": "ADS.DE",
+    "name": "Adidas",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "BAS.DE",
+    "name": "BASF",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "BAYN.DE",
+    "name": "Bayer",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "BEI.DE",
+    "name": "Beiersdorf",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "BMW.DE",
+    "name": "BMW",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "BNR.DE",
+    "name": "Brenntag",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "CBK.DE",
+    "name": "Commerzbank",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "CON.DE",
+    "name": "Continental",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "DB1.DE",
+    "name": "Deutsche Börse",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "DHL.DE",
+    "name": "Deutsche Post",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "DTG.DE",
+    "name": "Daimler Truck",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "EOAN.DE",
+    "name": "E.ON",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "FME.DE",
+    "name": "Fresenius Medical Care",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "FRE.DE",
+    "name": "Fresenius",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "G1A.DE",
+    "name": "GEA Group",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "G24.DE",
+    "name": "Scout24",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "HEI.DE",
+    "name": "Heidelberg Materials",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "HEN3.DE",
+    "name": "Henkel",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "HNR1.DE",
+    "name": "Hannover Re",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "IFX.DE",
+    "name": "Infineon Technologies",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz Group",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "MRK.DE",
+    "name": "Merck",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "MTX.DE",
+    "name": "MTU Aero Engines",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "PAH3.DE",
+    "name": "Porsche SE",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "QIA.DE",
+    "name": "Qiagen",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "RWE.DE",
+    "name": "RWE",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "SAP.DE",
+    "name": "SAP",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "SHL.DE",
+    "name": "Siemens Healthineers",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "SIE.DE",
+    "name": "Siemens",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "SY1.DE",
+    "name": "Symrise",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "VNA.DE",
+    "name": "Vonovia",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "VOW3.DE",
+    "name": "Volkswagen Group",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "ZAL.DE",
+    "name": "Zalando",
+    "market": "DE",
+    "indices": [
+      "dax"
+    ]
+  },
+  {
+    "symbol": "AC.PA",
+    "name": "Accor",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "ACA.PA",
+    "name": "Crédit Agricole",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "AI.PA",
+    "name": "Air Liquide",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "BN.PA",
+    "name": "Danone",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "BNP.PA",
+    "name": "BNP Paribas",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "BVI.PA",
+    "name": "Bureau Veritas",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "CA.PA",
+    "name": "Carrefour",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "CAP.PA",
+    "name": "Capgemini",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "CS.PA",
+    "name": "Axa",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "DG.PA",
+    "name": "Vinci",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "DSY.PA",
+    "name": "Dassault Systèmes",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "EL.PA",
+    "name": "EssilorLuxottica",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "EN.PA",
+    "name": "Bouygues",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "ENGI.PA",
+    "name": "Engie",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "ENX.PA",
+    "name": "Euronext",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "ERF.PA",
+    "name": "Eurofins Scientific",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "FGR.PA",
+    "name": "Eiffage",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "GLE.PA",
+    "name": "Société Générale",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "HO.PA",
+    "name": "Thales",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "KER.PA",
+    "name": "Kering",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "LR.PA",
+    "name": "Legrand",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "MC.PA",
+    "name": "LVMH",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "ML.PA",
+    "name": "Michelin",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "MT.AS",
+    "name": "ArcelorMittal",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "OR.PA",
+    "name": "L'Oréal",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "ORA.PA",
+    "name": "Orange",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "PUB.PA",
+    "name": "Publicis",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "RI.PA",
+    "name": "Pernod Ricard",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "RMS.PA",
+    "name": "Hermès",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "RNO.PA",
+    "name": "Renault",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "SAF.PA",
+    "name": "Safran",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "SAN.PA",
+    "name": "Sanofi",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "SGO.PA",
+    "name": "Saint-Gobain",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "STLAP.PA",
+    "name": "Stellantis",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "STMPA.PA",
+    "name": "STMicroelectronics",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "SU.PA",
+    "name": "Schneider Electric",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "TTE.PA",
+    "name": "TotalEnergies",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "URW.PA",
+    "name": "Unibail-Rodamco-Westfield",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "VIE.PA",
+    "name": "Veolia",
+    "market": "FR",
+    "indices": [
+      "cac40"
+    ]
+  },
+  {
+    "symbol": "ABI.BR",
+    "name": "Anheuser-Busch InBev",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "AD.AS",
+    "name": "Ahold Delhaize",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ADS.DE",
+    "name": "Adidas",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ADYEN.AS",
+    "name": "Adyen",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "AI.PA",
+    "name": "Air Liquide",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ARGX.BR",
+    "name": "Argenx",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ASML.AS",
+    "name": "ASML Holding",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "BAS.DE",
+    "name": "BASF",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "BAYN.DE",
+    "name": "Bayer",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "BBVA.MC",
+    "name": "BBVA",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "BMW.DE",
+    "name": "BMW",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "BN.PA",
+    "name": "Danone",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "BNP.PA",
+    "name": "BNP Paribas",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "CS.PA",
+    "name": "Axa",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "DB1.DE",
+    "name": "Deutsche Börse",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "DG.PA",
+    "name": "Vinci SA",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "DHL.DE",
+    "name": "Deutsche Post",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "EL.PA",
+    "name": "EssilorLuxottica",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ENEL.MI",
+    "name": "Enel",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ENGI.PA",
+    "name": "Engie",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ENI.MI",
+    "name": "Eni",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "IBE.MC",
+    "name": "Iberdrola",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "IFX.DE",
+    "name": "Infineon Technologies",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "INGA.AS",
+    "name": "ING Group",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ISP.MI",
+    "name": "Intesa Sanpaolo",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ITX.MC",
+    "name": "Inditex",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz Group",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "MC.PA",
+    "name": "LVMH Moët Hennessy Louis Vuitton",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "NDA-FI.HE",
+    "name": "Nordea",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "NOKIA.HE",
+    "name": "Nokia",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "OR.PA",
+    "name": "L'Oréal",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "PRX.AS",
+    "name": "Prosus",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "RACE.MI",
+    "name": "Ferrari",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "RMS.PA",
+    "name": "Hermès",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "SAF.PA",
+    "name": "Safran",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "SAN.MC",
+    "name": "Banco Santander",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "SAN.PA",
+    "name": "Sanofi",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "SAP.DE",
+    "name": "SAP",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "SGO.PA",
+    "name": "Saint-Gobain",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "SIE.DE",
+    "name": "Siemens",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "SU.PA",
+    "name": "Schneider Electric",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "TTE.PA",
+    "name": "TotalEnergies",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "UCG.MI",
+    "name": "UniCredit",
+    "market": "EU",
+    "indices": [
+      "eurostoxx50"
+    ]
+  },
+  {
+    "symbol": "ABN.AS",
+    "name": "ABN AMRO",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "AD.AS",
+    "name": "Ahold Delhaize",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "ADYEN.AS",
+    "name": "Adyen",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "AGN.AS",
+    "name": "Aegon",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "AKZA.AS",
+    "name": "AkzoNobel",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "ASM.AS",
+    "name": "ASM International",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "ASML.AS",
+    "name": "ASML Holding",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "ASRNL.AS",
+    "name": "ASR Nederland",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "BESI.AS",
+    "name": "BE Semiconductors",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "DSFIR.AS",
+    "name": "DSM Firmenich AG",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "EXO.AS",
+    "name": "Exor",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "HEIA.AS",
+    "name": "Heineken",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "IMCD.AS",
+    "name": "IMCD",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "INGA.AS",
+    "name": "ING Group",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "KPN.AS",
+    "name": "KPN",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "MT.AS",
+    "name": "ArcelorMittal",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "NN.AS",
+    "name": "NN Group",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "PHIA.AS",
+    "name": "Philips",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "PRX.AS",
+    "name": "Prosus",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "RAND.AS",
+    "name": "Randstad",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "REN.AS",
+    "name": "RELX",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "SHELL.AS",
+    "name": "Shell plc",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "UMG.AS",
+    "name": "Universal Music Group",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "UNA.AS",
+    "name": "Unilever",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "WKL.AS",
+    "name": "Wolters Kluwer",
+    "market": "NL",
+    "indices": [
+      "aex"
+    ]
+  },
+  {
+    "symbol": "ACS.MC",
+    "name": "ACS",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "ACX.MC",
+    "name": "Acerinox",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "AENA.MC",
+    "name": "AENA",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "AMS.MC",
+    "name": "Amadeus IT Group",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "ANA.MC",
+    "name": "Acciona",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "ANE.MC",
+    "name": "Acciona Energía",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "BBVA.MC",
+    "name": "BBVA",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "BKT.MC",
+    "name": "Bankinter",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "CABK.MC",
+    "name": "CaixaBank",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "CLNX.MC",
+    "name": "Cellnex Telecom",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "COL.MC",
+    "name": "Inmobiliaria Colonial",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "ELE.MC",
+    "name": "Endesa",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "ENG.MC",
+    "name": "Enagás",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "FDR.MC",
+    "name": "Fluidra",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "FER.MC",
+    "name": "Ferrovial",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "GRF.MC",
+    "name": "Grifols",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "IAG.MC",
+    "name": "International Airlines Group",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "IBE.MC",
+    "name": "Iberdrola",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "IDR.MC",
+    "name": "Indra",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "ITX.MC",
+    "name": "Inditex",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "LOG.MC",
+    "name": "Logista",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "MAP.MC",
+    "name": "Mapfre",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "MRL.MC",
+    "name": "Merlin Properties",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "MTS.MC",
+    "name": "ArcelorMittal",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "NTGY.MC",
+    "name": "Naturgy",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "PUIG.MC",
+    "name": "Puig",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "RED.MC",
+    "name": "Redeia Corporación",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "REP.MC",
+    "name": "Repsol",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "ROVI.MC",
+    "name": "Laboratorios Rovi",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "SAB.MC",
+    "name": "Banco Sabadell",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "SAN.MC",
+    "name": "Santander",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "SCYR.MC",
+    "name": "Sacyr",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "SLR.MC",
+    "name": "Solaria",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "TEF.MC",
+    "name": "Telefónica",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "UNI.MC",
+    "name": "Unicaja",
+    "market": "ES",
+    "indices": [
+      "ibex35"
+    ]
+  },
+  {
+    "symbol": "00001",
+    "name": "CK Hutchison Holdings Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00002",
+    "name": "CLP Holdings Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00003",
+    "name": "Hong Kong and China Gas Company Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00005",
+    "name": "HSBC Holdings plc",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00006",
+    "name": "Power Assets Holdings Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00012",
+    "name": "Henderson Land Development Company Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00016",
+    "name": "Sun Hung Kai Properties Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00027",
+    "name": "Galaxy Entertainment Group Ltd.",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00066",
+    "name": "MTR Corporation Ltd",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00101",
+    "name": "Hang Lung Properties Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00175",
+    "name": "Geely Auto",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00241",
+    "name": "Alibaba Health",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00267",
+    "name": "CITIC Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00285",
+    "name": "BYD Electronics",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00288",
+    "name": "WH Group",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00291",
+    "name": "China Resources Beer",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00300",
+    "name": "Midea Group",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00316",
+    "name": "Orient Overseas (International) Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00322",
+    "name": "Tingyi",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00386",
+    "name": "Sinopec Corp",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00388",
+    "name": "HKEx Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00669",
+    "name": "Techtronic Industries",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00688",
+    "name": "China Overseas Land & Investment Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00700",
+    "name": "Tencent Holdings Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00762",
+    "name": "China Unicom",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00823",
+    "name": "Link REIT",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00836",
+    "name": "China Resources Power",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00857",
+    "name": "PetroChina Company Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00868",
+    "name": "Xinyi Glass",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00881",
+    "name": "Zhongsheng Group",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00883",
+    "name": "CNOOC Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00939",
+    "name": "China Construction Bank",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00941",
+    "name": "China Mobile Ltd",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00960",
+    "name": "Longfor Properties",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00968",
+    "name": "Xinyi Solar",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00981",
+    "name": "Semiconductor Manufacturing International Corporation",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "00992",
+    "name": "Lenovo",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01024",
+    "name": "Kuaishou",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01038",
+    "name": "Cheung Kong Infrastructure Holdings Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01044",
+    "name": "Hengan International Group Co. Ltd",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01088",
+    "name": "China Shenhua Energy",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01093",
+    "name": "CSPC Pharmaceutical Group",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01099",
+    "name": "Sinopharm Group",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01109",
+    "name": "China Resources Land Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01113",
+    "name": "CK Asset Holdings",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01177",
+    "name": "Sino Biopharm",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01209",
+    "name": "China Resources Mixc Lifestyle",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01211",
+    "name": "BYD Company",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01299",
+    "name": "AIA Group Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01378",
+    "name": "China Hongqiao Group",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01398",
+    "name": "Industrial and Commercial Bank of China",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01810",
+    "name": "Xiaomi",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01876",
+    "name": "Budweiser Brewing Company APAC",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01928",
+    "name": "Sands China",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01929",
+    "name": "Chow Tai Fook",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "01997",
+    "name": "Wharf Real Estate Investment Company Limited",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02015",
+    "name": "Li Auto",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02020",
+    "name": "Anta Sports",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02057",
+    "name": "ZTO Express",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02269",
+    "name": "WuXi Biologics",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02313",
+    "name": "Shenzhou International",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02318",
+    "name": "Ping An Insurance",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02319",
+    "name": "Mengniu Dairy",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02331",
+    "name": "Li-Ning",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02359",
+    "name": "WuXi AppTec",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02382",
+    "name": "Sunny Optical",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02388",
+    "name": "BOC Hong Kong (Holdings) Ltd",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02618",
+    "name": "JD Logistics",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02628",
+    "name": "China Life",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02688",
+    "name": "ENN Energy",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "02899",
+    "name": "Zijin Mining",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "03690",
+    "name": "Meituan",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "03692",
+    "name": "Hansoh Pharmaceutical Group",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "03968",
+    "name": "China Merchants Bank",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "03988",
+    "name": "Bank of China Ltd",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "06618",
+    "name": "JD Health",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "06690",
+    "name": "Haier",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "06862",
+    "name": "Haidilao",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "09618",
+    "name": "JD.com",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "09633",
+    "name": "Nongfu Spring",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "09888",
+    "name": "Baidu",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "09961",
+    "name": "Trip.com Group",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "09988",
+    "name": "Alibaba Group",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "09992",
+    "name": "Pop Mart",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "09999",
+    "name": "NetEase",
+    "market": "HK",
+    "indices": [
+      "hsi"
+    ]
+  },
+  {
+    "symbol": "000080",
+    "name": "HiteJinro",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000100",
+    "name": "Yuhan",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000120",
+    "name": "CJ Logistics",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000150",
+    "name": "Doosan",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000210",
+    "name": "DL",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000240",
+    "name": "Hankook & Company",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000270",
+    "name": "Kia",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000500",
+    "name": "Gaon Cable",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000660",
+    "name": "SK Hynix",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000720",
+    "name": "Hyundai E&C",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000810",
+    "name": "Samsung Fire & Marine",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000880",
+    "name": "Hanwha",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "000990",
+    "name": "DB HiTek",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "001040",
+    "name": "CJ",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "001430",
+    "name": "Seah Besteel",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "001440",
+    "name": "Taihan Cable & Solution",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "001450",
+    "name": "Hyundai Marine & Fire",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "001740",
+    "name": "SK Networks",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "001800",
+    "name": "Orion Holdings",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "002380",
+    "name": "KCC",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "002790",
+    "name": "Amorepacific Holdings",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "002840",
+    "name": "Miwon Commercial",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "002960",
+    "name": "Hankook Shell Oil",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "003030",
+    "name": "Seah Steel Holdings",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "003090",
+    "name": "Daewoong",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "003230",
+    "name": "Samyang Foods",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "003240",
+    "name": "Taekwang Industrial",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "003490",
+    "name": "Korean Air",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "003550",
+    "name": "LG",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "003670",
+    "name": "POSCO Future M",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "004000",
+    "name": "Lotte Fine Chemical",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "004020",
+    "name": "Hyundai Steel",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "004170",
+    "name": "Shinsegae",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "004370",
+    "name": "Nongshim",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "004800",
+    "name": "Hyosung Corp",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "004990",
+    "name": "Lotte",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "005300",
+    "name": "Lotte Chilsung",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "005380",
+    "name": "Hyundai Motor",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "005440",
+    "name": "Hyundai GF Holdings",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "005490",
+    "name": "POSCO",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "005830",
+    "name": "DB Insurance",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "005850",
+    "name": "SL",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "005930",
+    "name": "Samsung Electronics",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "005940",
+    "name": "NH Investment & Securities",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "006040",
+    "name": "Dongwon Industries",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "006110",
+    "name": "Sama Aluminium",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "006260",
+    "name": "LS",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "006280",
+    "name": "Green Cross",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "006400",
+    "name": "Samsung SDI",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "006800",
+    "name": "Mirae Asset Securities",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "007070",
+    "name": "GS Retail",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "007310",
+    "name": "Ottogi",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "007340",
+    "name": "DN Automotive",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "007660",
+    "name": "Isu Petasys",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "008770",
+    "name": "Hotel Shilla",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "008930",
+    "name": "Hanmi Science",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "009150",
+    "name": "Samsung Electro-Mechanics",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "009420",
+    "name": "Hanall Biopharma",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "009540",
+    "name": "HD KSOE",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "009830",
+    "name": "Hanwha Solutions",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "009970",
+    "name": "Youngone Holdings",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "010060",
+    "name": "OCI Holdings",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "010120",
+    "name": "LS Electric",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "010130",
+    "name": "Korea Zinc",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "010140",
+    "name": "Samsung Heavy Industries",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "010950",
+    "name": "S-Oil",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "011070",
+    "name": "LG Innotek",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "011170",
+    "name": "Lotte Chemical",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "011200",
+    "name": "HMM",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "011210",
+    "name": "Hyundai WIA",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "011780",
+    "name": "Kumho Petrochemical",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "011790",
+    "name": "SKC",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "012330",
+    "name": "Hyundai Mobis",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "012450",
+    "name": "Hanwha Aerospace",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "0126Z0",
+    "name": "Samsung Epis",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "012750",
+    "name": "S-1",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "014680",
+    "name": "Hansol Chemical",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "014820",
+    "name": "Dongwon Systems",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "015760",
+    "name": "KEPCO",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "016360",
+    "name": "Samsung Securities",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "017670",
+    "name": "SK Telecom",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "017800",
+    "name": "Hyundai Elevator",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "017960",
+    "name": "Hankuk Carbon",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "018260",
+    "name": "Samsung SDS",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "018880",
+    "name": "Hanon Systems",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "021240",
+    "name": "Coway",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "022100",
+    "name": "POSCO DX",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "023530",
+    "name": "Lotte Shopping",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "024110",
+    "name": "Industrial Bank of Korea",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "026960",
+    "name": "Dongsuh",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "028050",
+    "name": "Samsung E&A",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "028260",
+    "name": "Samsung C&T",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "028670",
+    "name": "Pan Ocean",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "029780",
+    "name": "Samsung Card",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "030000",
+    "name": "Cheil Worldwide",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "030200",
+    "name": "KT",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "031210",
+    "name": "Seoul Guarantee Insurance",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "032640",
+    "name": "LG Uplus",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "032830",
+    "name": "Samsung Life",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "033780",
+    "name": "KT&G",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "034020",
+    "name": "Doosan Enerbility",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "034220",
+    "name": "LG Display",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "034230",
+    "name": "Paradise",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "034730",
+    "name": "SK",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "035250",
+    "name": "Kangwon Land",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "035420",
+    "name": "Naver",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "035720",
+    "name": "Kakao",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "036460",
+    "name": "Korea Gas",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "036570",
+    "name": "NC",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "039490",
+    "name": "Kiwoom Securities",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "042660",
+    "name": "Hanwha Ocean",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "042700",
+    "name": "Hanmi Semiconductor",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "047040",
+    "name": "Daewoo E&C",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "047050",
+    "name": "POSCO International",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "047810",
+    "name": "Korea Aerospace",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "051600",
+    "name": "KEPCO KPS",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "051900",
+    "name": "LG H&H",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "051910",
+    "name": "LG Chem",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "052690",
+    "name": "KEPCO E&C",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "055550",
+    "name": "Shinhan Financial",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "062040",
+    "name": "Sanil Electric",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "064350",
+    "name": "Hyundai Rotem",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "064400",
+    "name": "LG CNS",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "066570",
+    "name": "LG Electronics",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "066970",
+    "name": "L&F",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "068270",
+    "name": "Celltrion",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "069620",
+    "name": "Daewoong Pharmaceutical",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "069960",
+    "name": "Hyundai Department Store",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "071050",
+    "name": "Korea Investment",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "071970",
+    "name": "HD Hyundai Marine Engine",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "073240",
+    "name": "Kumho Tire",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "078930",
+    "name": "GS",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "079550",
+    "name": "LIG Nex1",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "081660",
+    "name": "Misto",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "082740",
+    "name": "Hanwha Engine",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "086280",
+    "name": "Hyundai Glovis",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "086790",
+    "name": "Hana Financial",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "088350",
+    "name": "Hanwha Life",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "090430",
+    "name": "Amorepacific",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "093370",
+    "name": "Foosung",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "096770",
+    "name": "SK Innovation",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "097950",
+    "name": "CJ CheilJedang",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "103140",
+    "name": "Poongsan",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "103590",
+    "name": "Iljin Electric",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "105560",
+    "name": "KB Financial",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "111770",
+    "name": "Youngone",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "112610",
+    "name": "CS Wind",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "120110",
+    "name": "Kolon Industries",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "128940",
+    "name": "Hanmi Pharm",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "137310",
+    "name": "SD Biosensor",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "138040",
+    "name": "Meritz Financial",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "138930",
+    "name": "BNK Financial",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "139130",
+    "name": "IM Financial",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "139480",
+    "name": "Emart",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "161390",
+    "name": "Hankook",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "161890",
+    "name": "Kolmar Korea",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "175330",
+    "name": "JB Financial",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "178920",
+    "name": "PI Advanced Materials",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "180640",
+    "name": "Hanjin KAL",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "185750",
+    "name": "Chong Kun Dang",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "192080",
+    "name": "DoubleU Games",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "192820",
+    "name": "Cosmax",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "204320",
+    "name": "HL Mando",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "207940",
+    "name": "Samsung Biologics",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "241560",
+    "name": "Doosan Bobcat",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "251270",
+    "name": "Netmarble",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "259960",
+    "name": "Krafton",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "267250",
+    "name": "HD Hyundai",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "267260",
+    "name": "HD Hyundai Electric",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "267270",
+    "name": "HD Construction Equipment",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "268280",
+    "name": "Miwon Specialty Chemical",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "271560",
+    "name": "Orion",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "272210",
+    "name": "Hanwha Systems",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "278470",
+    "name": "APR",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "280360",
+    "name": "Lotte Wellfood",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "282330",
+    "name": "BGF Retail",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "285130",
+    "name": "SK Chemicals",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "298020",
+    "name": "Hyosung TNC",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "298040",
+    "name": "Hyosung Heavy Industries",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "298050",
+    "name": "HS Hyosung Advanced Materials",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "300720",
+    "name": "Hanil Cement",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "302440",
+    "name": "SK Bioscience",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "307950",
+    "name": "Hyundai AutoEver",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "316140",
+    "name": "Woori Financial",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "323410",
+    "name": "KakaoBank",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "326030",
+    "name": "SK Biopharm",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "329180",
+    "name": "HD Hyundai Heavy Industries",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "336260",
+    "name": "Doosan Fuel Cell",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "352820",
+    "name": "Hybe",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "353200",
+    "name": "Daeduck Electronics",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "373220",
+    "name": "LG Energy Solution",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "375500",
+    "name": "DL E&C",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "377300",
+    "name": "KakaoPay",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "383220",
+    "name": "F&F",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "402340",
+    "name": "SK Square",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "443060",
+    "name": "HD Hyundai Marine Solution",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "450080",
+    "name": "Ecopro Materials",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "454910",
+    "name": "Doosan Robotics",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "457190",
+    "name": "Isu Specialty Chemical",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  },
+  {
+    "symbol": "483650",
+    "name": "d'Alba Global",
+    "market": "KR",
+    "indices": [
+      "kospi200"
+    ]
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "symbol": "AC.PA",
+    "name": "Accor"
+  },
+  {
+    "symbol": "ACA.PA",
+    "name": "Crédit Agricole"
+  },
+  {
+    "symbol": "AI.PA",
+    "name": "Air Liquide"
+  },
+  {
+    "symbol": "AIR.PA",
+    "name": "Airbus"
+  },
+  {
+    "symbol": "BN.PA",
+    "name": "Danone"
+  },
+  {
+    "symbol": "BNP.PA",
+    "name": "BNP Paribas"
+  },
+  {
+    "symbol": "BVI.PA",
+    "name": "Bureau Veritas"
+  },
+  {
+    "symbol": "CA.PA",
+    "name": "Carrefour"
+  },
+  {
+    "symbol": "CAP.PA",
+    "name": "Capgemini"
+  },
+  {
+    "symbol": "CS.PA",
+    "name": "Axa"
+  },
+  {
+    "symbol": "DG.PA",
+    "name": "Vinci"
+  },
+  {
+    "symbol": "DSY.PA",
+    "name": "Dassault Systèmes"
+  },
+  {
+    "symbol": "EL.PA",
+    "name": "EssilorLuxottica"
+  },
+  {
+    "symbol": "EN.PA",
+    "name": "Bouygues"
+  },
+  {
+    "symbol": "ENGI.PA",
+    "name": "Engie"
+  },
+  {
+    "symbol": "ENX.PA",
+    "name": "Euronext"
+  },
+  {
+    "symbol": "ERF.PA",
+    "name": "Eurofins Scientific"
+  },
+  {
+    "symbol": "FGR.PA",
+    "name": "Eiffage"
+  },
+  {
+    "symbol": "GLE.PA",
+    "name": "Société Générale"
+  },
+  {
+    "symbol": "HO.PA",
+    "name": "Thales"
+  },
+  {
+    "symbol": "KER.PA",
+    "name": "Kering"
+  },
+  {
+    "symbol": "LR.PA",
+    "name": "Legrand"
+  },
+  {
+    "symbol": "MC.PA",
+    "name": "LVMH"
+  },
+  {
+    "symbol": "ML.PA",
+    "name": "Michelin"
+  },
+  {
+    "symbol": "MT.AS",
+    "name": "ArcelorMittal"
+  },
+  {
+    "symbol": "OR.PA",
+    "name": "L'Oréal"
+  },
+  {
+    "symbol": "ORA.PA",
+    "name": "Orange"
+  },
+  {
+    "symbol": "PUB.PA",
+    "name": "Publicis"
+  },
+  {
+    "symbol": "RI.PA",
+    "name": "Pernod Ricard"
+  },
+  {
+    "symbol": "RMS.PA",
+    "name": "Hermès"
+  },
+  {
+    "symbol": "RNO.PA",
+    "name": "Renault"
+  },
+  {
+    "symbol": "SAF.PA",
+    "name": "Safran"
+  },
+  {
+    "symbol": "SAN.PA",
+    "name": "Sanofi"
+  },
+  {
+    "symbol": "SGO.PA",
+    "name": "Saint-Gobain"
+  },
+  {
+    "symbol": "STLAP.PA",
+    "name": "Stellantis"
+  },
+  {
+    "symbol": "STMPA.PA",
+    "name": "STMicroelectronics"
+  },
+  {
+    "symbol": "SU.PA",
+    "name": "Schneider Electric"
+  },
+  {
+    "symbol": "TTE.PA",
+    "name": "TotalEnergies"
+  },
+  {
+    "symbol": "URW.PA",
+    "name": "Unibail-Rodamco-Westfield"
+  },
+  {
+    "symbol": "VIE.PA",
+    "name": "Veolia"
+  }
+]

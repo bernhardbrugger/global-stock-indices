@@ -1,0 +1,142 @@
+[
+  {
+    "symbol": "ACS.MC",
+    "name": "ACS"
+  },
+  {
+    "symbol": "ACX.MC",
+    "name": "Acerinox"
+  },
+  {
+    "symbol": "AENA.MC",
+    "name": "AENA"
+  },
+  {
+    "symbol": "AMS.MC",
+    "name": "Amadeus IT Group"
+  },
+  {
+    "symbol": "ANA.MC",
+    "name": "Acciona"
+  },
+  {
+    "symbol": "ANE.MC",
+    "name": "Acciona Energía"
+  },
+  {
+    "symbol": "BBVA.MC",
+    "name": "BBVA"
+  },
+  {
+    "symbol": "BKT.MC",
+    "name": "Bankinter"
+  },
+  {
+    "symbol": "CABK.MC",
+    "name": "CaixaBank"
+  },
+  {
+    "symbol": "CLNX.MC",
+    "name": "Cellnex Telecom"
+  },
+  {
+    "symbol": "COL.MC",
+    "name": "Inmobiliaria Colonial"
+  },
+  {
+    "symbol": "ELE.MC",
+    "name": "Endesa"
+  },
+  {
+    "symbol": "ENG.MC",
+    "name": "Enagás"
+  },
+  {
+    "symbol": "FDR.MC",
+    "name": "Fluidra"
+  },
+  {
+    "symbol": "FER.MC",
+    "name": "Ferrovial"
+  },
+  {
+    "symbol": "GRF.MC",
+    "name": "Grifols"
+  },
+  {
+    "symbol": "IAG.MC",
+    "name": "International Airlines Group"
+  },
+  {
+    "symbol": "IBE.MC",
+    "name": "Iberdrola"
+  },
+  {
+    "symbol": "IDR.MC",
+    "name": "Indra"
+  },
+  {
+    "symbol": "ITX.MC",
+    "name": "Inditex"
+  },
+  {
+    "symbol": "LOG.MC",
+    "name": "Logista"
+  },
+  {
+    "symbol": "MAP.MC",
+    "name": "Mapfre"
+  },
+  {
+    "symbol": "MRL.MC",
+    "name": "Merlin Properties"
+  },
+  {
+    "symbol": "MTS.MC",
+    "name": "ArcelorMittal"
+  },
+  {
+    "symbol": "NTGY.MC",
+    "name": "Naturgy"
+  },
+  {
+    "symbol": "PUIG.MC",
+    "name": "Puig"
+  },
+  {
+    "symbol": "RED.MC",
+    "name": "Redeia Corporación"
+  },
+  {
+    "symbol": "REP.MC",
+    "name": "Repsol"
+  },
+  {
+    "symbol": "ROVI.MC",
+    "name": "Laboratorios Rovi"
+  },
+  {
+    "symbol": "SAB.MC",
+    "name": "Banco Sabadell"
+  },
+  {
+    "symbol": "SAN.MC",
+    "name": "Santander"
+  },
+  {
+    "symbol": "SCYR.MC",
+    "name": "Sacyr"
+  },
+  {
+    "symbol": "SLR.MC",
+    "name": "Solaria"
+  },
+  {
+    "symbol": "TEF.MC",
+    "name": "Telefónica"
+  },
+  {
+    "symbol": "UNI.MC",
+    "name": "Unicaja"
+  }
+]

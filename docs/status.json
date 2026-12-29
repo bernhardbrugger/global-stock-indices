@@ -1,0 +1,179 @@
+{
+  "sp500": {
+    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "US",
+    "state": "unavailable",
+    "count": 0
+  },
+  "nasdaq100": {
+    "source": "https://en.wikipedia.org/wiki/Nasdaq-100",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "US",
+    "state": "unavailable",
+    "count": 0
+  },
+  "djia": {
+    "source": "https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "US",
+    "state": "unavailable",
+    "count": 0
+  },
+  "sp400": {
+    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "US",
+    "state": "unavailable",
+    "count": 0
+  },
+  "sp600": {
+    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_600_companies",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "US",
+    "since": "2026-12-29T14:54:59+00:00",
+    "state": "ok",
+    "last_success": "2026-12-29T14:54:59+00:00",
+    "count": 603
+  },
+  "dax": {
+    "source": "https://en.wikipedia.org/wiki/DAX",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "DE",
+    "since": "2026-12-29T14:54:59+00:00",
+    "state": "ok",
+    "last_success": "2026-12-29T14:54:59+00:00",
+    "count": 40
+  },
+  "mdax": {
+    "source": "https://en.wikipedia.org/wiki/MDAX",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "DE",
+    "state": "unavailable",
+    "count": 0
+  },
+  "sdax": {
+    "source": "https://en.wikipedia.org/wiki/SDAX",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "DE",
+    "state": "unavailable",
+    "count": 0
+  },
+  "tecdax": {
+    "source": "https://en.wikipedia.org/wiki/TecDAX",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "DE",
+    "state": "unavailable",
+    "count": 0
+  },
+  "atx": {
+    "source": "https://en.wikipedia.org/wiki/Austrian_Traded_Index",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "AT",
+    "state": "unavailable",
+    "count": 0
+  },
+  "smi": {
+    "source": "https://en.wikipedia.org/wiki/Swiss_Market_Index",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "CH",
+    "state": "unavailable",
+    "count": 0
+  },
+  "ftse100": {
+    "source": "https://en.wikipedia.org/wiki/FTSE_100_Index",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "GB",
+    "state": "unavailable",
+    "count": 0
+  },
+  "cac40": {
+    "source": "https://en.wikipedia.org/wiki/CAC_40",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "FR",
+    "since": "2026-12-29T14:54:59+00:00",
+    "state": "ok",
+    "last_success": "2026-12-29T14:54:59+00:00",
+    "count": 40
+  },
+  "eurostoxx50": {
+    "source": "https://en.wikipedia.org/wiki/EURO_STOXX_50",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "EU",
+    "since": "2026-12-29T14:54:59+00:00",
+    "state": "ok",
+    "last_success": "2026-12-29T14:54:59+00:00",
+    "count": 50
+  },
+  "aex": {
+    "source": "https://en.wikipedia.org/wiki/AEX_index",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "NL",
+    "since": "2026-12-29T14:54:59+00:00",
+    "state": "ok",
+    "last_success": "2026-12-29T14:54:59+00:00",
+    "count": 25
+  },
+  "ibex35": {
+    "source": "https://en.wikipedia.org/wiki/IBEX_35",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "ES",
+    "since": "2026-12-29T14:54:59+00:00",
+    "state": "ok",
+    "last_success": "2026-12-29T14:54:59+00:00",
+    "count": 35
+  },
+  "nikkei225": {
+    "source": "https://en.wikipedia.org/wiki/Nikkei_225",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "JP",
+    "state": "unavailable",
+    "count": 0
+  },
+  "hsi": {
+    "source": "https://en.wikipedia.org/wiki/Hang_Seng_Index",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "HK",
+    "since": "2026-12-29T14:54:59+00:00",
+    "state": "ok",
+    "last_success": "2026-12-29T14:54:59+00:00",
+    "count": 85
+  },
+  "nifty50": {
+    "source": "https://en.wikipedia.org/wiki/NIFTY_50",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "IN",
+    "state": "unavailable",
+    "count": 0
+  },
+  "asx200": {
+    "source": "https://en.wikipedia.org/wiki/S%26P/ASX_200",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "AU",
+    "state": "unavailable",
+    "count": 0
+  },
+  "kospi200": {
+    "source": "https://en.wikipedia.org/wiki/KOSPI_200",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "KR",
+    "since": "2026-12-29T14:54:59+00:00",
+    "state": "ok",
+    "last_success": "2026-12-29T14:54:59+00:00",
+    "count": 200
+  },
+  "tsx60": {
+    "source": "https://en.wikipedia.org/wiki/S%26P/TSX_60",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "CA",
+    "state": "unavailable",
+    "count": 0
+  },
+  "ibovespa": {
+    "source": "https://en.wikipedia.org/wiki/%C3%8Dndice_Bovespa",
+    "checked": "2026-12-29T14:54:59+00:00",
+    "market": "BR",
+    "state": "unavailable",
+    "count": 0
+  }
+}

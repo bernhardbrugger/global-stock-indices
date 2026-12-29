@@ -1,0 +1,102 @@
+[
+  {
+    "symbol": "ABN.AS",
+    "name": "ABN AMRO"
+  },
+  {
+    "symbol": "AD.AS",
+    "name": "Ahold Delhaize"
+  },
+  {
+    "symbol": "ADYEN.AS",
+    "name": "Adyen"
+  },
+  {
+    "symbol": "AGN.AS",
+    "name": "Aegon"
+  },
+  {
+    "symbol": "AKZA.AS",
+    "name": "AkzoNobel"
+  },
+  {
+    "symbol": "ASM.AS",
+    "name": "ASM International"
+  },
+  {
+    "symbol": "ASML.AS",
+    "name": "ASML Holding"
+  },
+  {
+    "symbol": "ASRNL.AS",
+    "name": "ASR Nederland"
+  },
+  {
+    "symbol": "BESI.AS",
+    "name": "BE Semiconductors"
+  },
+  {
+    "symbol": "DSFIR.AS",
+    "name": "DSM Firmenich AG"
+  },
+  {
+    "symbol": "EXO.AS",
+    "name": "Exor"
+  },
+  {
+    "symbol": "HEIA.AS",
+    "name": "Heineken"
+  },
+  {
+    "symbol": "IMCD.AS",
+    "name": "IMCD"
+  },
+  {
+    "symbol": "INGA.AS",
+    "name": "ING Group"
+  },
+  {
+    "symbol": "KPN.AS",
+    "name": "KPN"
+  },
+  {
+    "symbol": "MT.AS",
+    "name": "ArcelorMittal"
+  },
+  {
+    "symbol": "NN.AS",
+    "name": "NN Group"
+  },
+  {
+    "symbol": "PHIA.AS",
+    "name": "Philips"
+  },
+  {
+    "symbol": "PRX.AS",
+    "name": "Prosus"
+  },
+  {
+    "symbol": "RAND.AS",
+    "name": "Randstad"
+  },
+  {
+    "symbol": "REN.AS",
+    "name": "RELX"
+  },
+  {
+    "symbol": "SHELL.AS",
+    "name": "Shell plc"
+  },
+  {
+    "symbol": "UMG.AS",
+    "name": "Universal Music Group"
+  },
+  {
+    "symbol": "UNA.AS",
+    "name": "Unilever"
+  },
+  {
+    "symbol": "WKL.AS",
+    "name": "Wolters Kluwer"
+  }
+]
