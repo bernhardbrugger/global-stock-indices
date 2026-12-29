@@ -25,3 +25,7 @@ class Checks(unittest.TestCase):
     def test_churn(self):
         with self.assertRaises(ValueError):
             changes([dict(symbol=x,name=x) for x in "ABCDEF"], [])
+
+    def test_equal_name_and_ticker(self):
+        table = pd.DataFrame({"Symbol":["IBM", ""], "Security":["IBM", ""]})
+        self.assertEqual(extract(table, 1, 1, "US")[0]["name"], "IBM")

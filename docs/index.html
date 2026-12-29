@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global stock indices • Data library</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:5vw 4vw;background:#f5f7f5;color:#142e31;font:16px/1.5 system-ui}header{border-top:5px solid #087659;padding:20px 0}b,small{font:600 13px monospace;letter-spacing:.07em;color:#087659}h1{font-size:clamp(34px,6vw,65px);letter-spacing:-.06em;line-height:1;margin:28px 0 16px}a{color:#006651;text-underline-offset:4px}nav{display:flex;gap:14px;flex-wrap:wrap}input{width:100%;padding:16px;border:1px solid #abbeba;border-radius:8px;font:inherit;margin:18px 0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:14px}article{border:1px solid #d5dfdc;background:white;padding:22px;border-radius:10px}h2{margin:0 0 14px;letter-spacing:-.03em}small{float:right}p{color:#496261}article nav{font:600 14px monospace;margin:14px 0}footer{margin-top:32px;font-size:14px}.warn{color:#98420a}
+</style>
+<header><b>DATA LIBRARY / EQUITIES</b><h1>Global stock indices</h1>
+<p id="summary">Waiting for the first successful build.</p>
+<nav><a href="all-stocks.json">All listings</a><a href="index-overlap.json">Shared tickers</a><a href="status.json">Source status</a><a href="https://github.com/bernhardbrugger/global-stock-indices">GitHub ↗</a></nav></header>
+<input type="search" aria-label="Filter indices" placeholder="Find an index or market, e.g. DAX or US">
+<section></section>
+<footer>Unofficial snapshots adapted from Wikipedia contributors · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Source links on each card. Timestamps reflect checks, not effective dates.</footer>
+<script src="catalog.js"></script>
+<script>
+const entries=Object.entries(catalog), query=document.querySelector('input'), grid=document.querySelector('section');
+function render(){
+ grid.replaceChildren();
+ const ok=entries.filter(([,v])=>v.state==='ok').length;
+ for(const [id,v] of entries){
+ if(!(id+v.market+v.source.split('/').pop()).toLowerCase().replace(/[^a-z0-9]/g,'').includes(query.value.toLowerCase().replace(/[^a-z0-9]/g,'')))continue;
+ const card=document.createElement('article');
+ const stale=v.state!=='ok'||Date.now()-Date.parse(v.last_success)>172800000;
+ card.innerHTML='<small>'+v.market+'</small><h2>'+id.toUpperCase()+'</h2><b class="'+(stale?'warn':'')+'">'+(v.count?v.count+' LISTINGS':'UNAVAILABLE')+(stale&&v.count?' · STALE':'')+'</b>';
+ if(v.count)card.innerHTML+='<nav>'+['csv','json','txt','parquet'].map(x=>'<a href="'+id+'/members.'+x+'">'+x.toUpperCase()+'</a>').join('')+'</nav><p>Last success '+v.last_success.slice(0,10)+'</p><a href="'+id+'/changes.csv">Changes</a> · ';
+ card.innerHTML+='<a href="'+v.source+'">Source ↗</a>';grid.append(card);
+ }
+ document.querySelector('#summary').textContent=ok+' of '+entries.length+' sources passed the last check · '+entries[0][1].checked.slice(0,10)+' UTC · '+grid.children.length+' shown';
+}
+query.oninput=render;render();
+</script></html>

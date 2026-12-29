@@ -27,13 +27,17 @@ def extract(table, low, high, market):
         return next(i for i, h in enumerate(headers) if re.search(pattern, h))
     ticker = column(r"ticker|symbol|^code$|stock code|^epic$|^ric$|^mnemo")
     company = column(r"company|security$|^name$|^constituent|^corporation|^stock name")
+    if ticker == company:
+        raise ValueError("ambiguous columns")
     rows = []
     for row in table.itertuples(index=False, name=None):
         s = clean(row[ticker]).upper().split(":")[-1].strip()
         n = clean(row[company])
+        if not s and not n:
+            continue
         if market in ("HK", "KR") and s.isdigit():
             s = s.zfill(5 if market == "HK" else 6)
-        if not re.fullmatch(r"[A-Z0-9][A-Z0-9.&_-]{0,23}", s) or not n or n[0] in "=+-@" or n == s:
+        if not re.fullmatch(r"[A-Z0-9][A-Z0-9.&_-]{0,23}", s) or not n or n[0] in "=+-@":
             raise ValueError(f"invalid symbol or name: {s!r}")
         rows.append(dict(symbol=s, name=n))
     if not low <= len(rows) <= high or len({x["symbol"] for x in rows}) != len(rows):
@@ -46,15 +50,15 @@ def download(url, spec):
     r = requests.get(url, timeout=30, headers={"User-Agent":
         "GlobalStockIndices/1.0 (https://github.com/bernhardbrugger/global-stock-indices/issues)"})
     r.raise_for_status()
-    tables = pd.read_html(StringIO(r.content.decode("utf-8")), flavor="lxml", keep_default_na=False)
+    tables = pd.read_html(StringIO(r.content.decode("utf-8")), flavor="lxml", displayed_only=False, keep_default_na=False)
     problems = []
     for table in tables:
         try:
             return extract(table, int(spec["min"]), int(spec["max"]), spec["market"])
         except (ValueError, StopIteration) as error:
-            if len(table) >= int(spec["min"]) - 3:
+            if len(table) >= 15 or "ticker" in str(table.columns).lower():
                 problems.append((len(table), list(table)[:5], str(error)))
-    raise ValueError(f"no valid table: {problems[:3]}")
+    raise ValueError(f"no valid table: {sorted(problems, key=lambda x: -x[0])[:5]}")
 
 
 def changes(old, new):
