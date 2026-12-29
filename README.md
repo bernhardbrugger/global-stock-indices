@@ -1,2 +1,3 @@
-# global-stock-indices
-Stock index constituents in CSV, JSON, TXT and Parquet with daily checks and observed membership changes.
+# Global stock indices
+
+Daily constituent snapshots. See [source configuration](indices.csv) and [workflow](.github/workflows/update.yml).
