@@ -1,0 +1,802 @@
+[
+  {
+    "symbol": "360",
+    "name": "Life360"
+  },
+  {
+    "symbol": "4DX",
+    "name": "4DMedical"
+  },
+  {
+    "symbol": "A2M",
+    "name": "a2 Milk Company"
+  },
+  {
+    "symbol": "AAI",
+    "name": "Alcoa"
+  },
+  {
+    "symbol": "AFI",
+    "name": "Australian Foundation Investment Company"
+  },
+  {
+    "symbol": "AGL",
+    "name": "AGL Energy"
+  },
+  {
+    "symbol": "AIA",
+    "name": "Auckland International Airport Limited"
+  },
+  {
+    "symbol": "ALD",
+    "name": "Ampol"
+  },
+  {
+    "symbol": "ALK",
+    "name": "Alkane Resources"
+  },
+  {
+    "symbol": "ALL",
+    "name": "Aristocrat Leisure"
+  },
+  {
+    "symbol": "ALQ",
+    "name": "ALS"
+  },
+  {
+    "symbol": "ALX",
+    "name": "Atlas Arteria"
+  },
+  {
+    "symbol": "AMC",
+    "name": "Amcor"
+  },
+  {
+    "symbol": "AMP",
+    "name": "AMP"
+  },
+  {
+    "symbol": "ANN",
+    "name": "Ansell"
+  },
+  {
+    "symbol": "ANZ",
+    "name": "Australia & New Zealand Banking Group"
+  },
+  {
+    "symbol": "APA",
+    "name": "APA Group"
+  },
+  {
+    "symbol": "APE",
+    "name": "Eagers Automotive"
+  },
+  {
+    "symbol": "ARB",
+    "name": "ARB Corporation"
+  },
+  {
+    "symbol": "ARG",
+    "name": "Argo Investments"
+  },
+  {
+    "symbol": "ASB",
+    "name": "Austal"
+  },
+  {
+    "symbol": "ASK",
+    "name": "Abacus Storage King"
+  },
+  {
+    "symbol": "ASX",
+    "name": "ASX"
+  },
+  {
+    "symbol": "AUB",
+    "name": "AUB Group"
+  },
+  {
+    "symbol": "AZJ",
+    "name": "Aurizon"
+  },
+  {
+    "symbol": "BEN",
+    "name": "Bendigo & Adelaide Bank"
+  },
+  {
+    "symbol": "BFL",
+    "name": "BSP Financial Group"
+  },
+  {
+    "symbol": "BGA",
+    "name": "Bega Cheese"
+  },
+  {
+    "symbol": "BGL",
+    "name": "Bellevue Gold"
+  },
+  {
+    "symbol": "BHP",
+    "name": "BHP"
+  },
+  {
+    "symbol": "BOQ",
+    "name": "Bank of Queensland"
+  },
+  {
+    "symbol": "BPT",
+    "name": "Beach Energy"
+  },
+  {
+    "symbol": "BRG",
+    "name": "Breville Group"
+  },
+  {
+    "symbol": "BSL",
+    "name": "BlueScope"
+  },
+  {
+    "symbol": "BWP",
+    "name": "BWP Trust"
+  },
+  {
+    "symbol": "BXB",
+    "name": "Brambles"
+  },
+  {
+    "symbol": "CAR",
+    "name": "CAR Group"
+  },
+  {
+    "symbol": "CBA",
+    "name": "Commonwealth Bank"
+  },
+  {
+    "symbol": "CDA",
+    "name": "Codan"
+  },
+  {
+    "symbol": "CEN",
+    "name": "Contact Energy"
+  },
+  {
+    "symbol": "CGF",
+    "name": "Challenger"
+  },
+  {
+    "symbol": "CHC",
+    "name": "Charter Hall"
+  },
+  {
+    "symbol": "CIA",
+    "name": "Champion Iron"
+  },
+  {
+    "symbol": "CIP",
+    "name": "Centuria Industrial REIT"
+  },
+  {
+    "symbol": "CLW",
+    "name": "Charter Hall Long WALE REIT"
+  },
+  {
+    "symbol": "CMM",
+    "name": "Capricorn Metals"
+  },
+  {
+    "symbol": "CNU",
+    "name": "Chorus"
+  },
+  {
+    "symbol": "COH",
+    "name": "Cochlear"
+  },
+  {
+    "symbol": "COL",
+    "name": "Coles Group"
+  },
+  {
+    "symbol": "CPU",
+    "name": "Computershare"
+  },
+  {
+    "symbol": "CQR",
+    "name": "Charter Hall Retail REIT"
+  },
+  {
+    "symbol": "CSC",
+    "name": "Capstone Copper"
+  },
+  {
+    "symbol": "CSL",
+    "name": "CSL"
+  },
+  {
+    "symbol": "CTD",
+    "name": "Corporate Travel Management"
+  },
+  {
+    "symbol": "CWY",
+    "name": "Cleanaway"
+  },
+  {
+    "symbol": "CYL",
+    "name": "Catalyst Metals"
+  },
+  {
+    "symbol": "DBI",
+    "name": "Dalrymple Bay Infrastructure"
+  },
+  {
+    "symbol": "DNL",
+    "name": "Dyno Nobel"
+  },
+  {
+    "symbol": "DOW",
+    "name": "Downer Group"
+  },
+  {
+    "symbol": "DRO",
+    "name": "Droneshield"
+  },
+  {
+    "symbol": "DRR",
+    "name": "Deterra Royalties"
+  },
+  {
+    "symbol": "DXS",
+    "name": "Dexus"
+  },
+  {
+    "symbol": "DYL",
+    "name": "Deep Yellow"
+  },
+  {
+    "symbol": "EBO",
+    "name": "EBOS Group"
+  },
+  {
+    "symbol": "EDV",
+    "name": "Endeavour Group"
+  },
+  {
+    "symbol": "EMR",
+    "name": "Emerald Resources"
+  },
+  {
+    "symbol": "EOS",
+    "name": "Electro Optic Systems Holdings"
+  },
+  {
+    "symbol": "EVN",
+    "name": "Evolution Mining"
+  },
+  {
+    "symbol": "EVT",
+    "name": "EVT"
+  },
+  {
+    "symbol": "FBU",
+    "name": "Fletcher Building"
+  },
+  {
+    "symbol": "FLT",
+    "name": "Flight Centre Travel Group"
+  },
+  {
+    "symbol": "FMG",
+    "name": "Fortescue"
+  },
+  {
+    "symbol": "FPH",
+    "name": "Fisher & Paykel Healthcare"
+  },
+  {
+    "symbol": "FRW",
+    "name": "Freightways Group"
+  },
+  {
+    "symbol": "GDG",
+    "name": "Generation Development Group"
+  },
+  {
+    "symbol": "GGP",
+    "name": "Greatland Resources"
+  },
+  {
+    "symbol": "GMD",
+    "name": "Genesis Minerals"
+  },
+  {
+    "symbol": "GMG",
+    "name": "Goodman Group"
+  },
+  {
+    "symbol": "GNE",
+    "name": "Genesis Energy"
+  },
+  {
+    "symbol": "GPT",
+    "name": "GPT Group"
+  },
+  {
+    "symbol": "GQG",
+    "name": "GQG Partners"
+  },
+  {
+    "symbol": "HDN",
+    "name": "HomeCo Daily Needs REIT"
+  },
+  {
+    "symbol": "HUB",
+    "name": "HUB24"
+  },
+  {
+    "symbol": "HVN",
+    "name": "Harvey Norman"
+  },
+  {
+    "symbol": "IAG",
+    "name": "Insurance Australia Group"
+  },
+  {
+    "symbol": "IFL",
+    "name": "Insignia Financial"
+  },
+  {
+    "symbol": "IFT",
+    "name": "Infratil"
+  },
+  {
+    "symbol": "IGO",
+    "name": "IGO"
+  },
+  {
+    "symbol": "ILU",
+    "name": "Iluka Resources"
+  },
+  {
+    "symbol": "IMD",
+    "name": "IMDEX"
+  },
+  {
+    "symbol": "JBH",
+    "name": "JB Hi-Fi"
+  },
+  {
+    "symbol": "JHX",
+    "name": "James Hardie"
+  },
+  {
+    "symbol": "L1G",
+    "name": "L1 Group"
+  },
+  {
+    "symbol": "LLC",
+    "name": "Lendlease"
+  },
+  {
+    "symbol": "LNW",
+    "name": "Light & Wonder"
+  },
+  {
+    "symbol": "LOV",
+    "name": "Lovisa"
+  },
+  {
+    "symbol": "LSF",
+    "name": "L1 Long Short Fund"
+  },
+  {
+    "symbol": "LTR",
+    "name": "Liontown Resources"
+  },
+  {
+    "symbol": "LYC",
+    "name": "Lynas Rare Earths"
+  },
+  {
+    "symbol": "MCY",
+    "name": "Mercury NZ"
+  },
+  {
+    "symbol": "MEZ",
+    "name": "Meridian Energy"
+  },
+  {
+    "symbol": "MFF",
+    "name": "MFF Capital Investments"
+  },
+  {
+    "symbol": "MFG",
+    "name": "Magellan Financial Group"
+  },
+  {
+    "symbol": "MGR",
+    "name": "Mirvac"
+  },
+  {
+    "symbol": "MIN",
+    "name": "Mineral Resources"
+  },
+  {
+    "symbol": "MND",
+    "name": "Monadelphous Group"
+  },
+  {
+    "symbol": "MPL",
+    "name": "Medibank"
+  },
+  {
+    "symbol": "MQG",
+    "name": "Macquarie Group"
+  },
+  {
+    "symbol": "MSB",
+    "name": "Mesoblast"
+  },
+  {
+    "symbol": "MTS",
+    "name": "Metcash"
+  },
+  {
+    "symbol": "MXT",
+    "name": "Metrics Master Income Trust"
+  },
+  {
+    "symbol": "NAB",
+    "name": "National Australia Bank"
+  },
+  {
+    "symbol": "NEM",
+    "name": "Newmont"
+  },
+  {
+    "symbol": "NHC",
+    "name": "New Hope"
+  },
+  {
+    "symbol": "NHF",
+    "name": "Nib"
+  },
+  {
+    "symbol": "NIC",
+    "name": "Nickel Industries"
+  },
+  {
+    "symbol": "NSR",
+    "name": "National Storage"
+  },
+  {
+    "symbol": "NST",
+    "name": "Northern Star Resources"
+  },
+  {
+    "symbol": "NWH",
+    "name": "NRW Holdings"
+  },
+  {
+    "symbol": "NWL",
+    "name": "Netwealth Group"
+  },
+  {
+    "symbol": "NWS",
+    "name": "News Corp Class B"
+  },
+  {
+    "symbol": "NXG",
+    "name": "Nexgen Energy"
+  },
+  {
+    "symbol": "NXT",
+    "name": "NextDC"
+  },
+  {
+    "symbol": "OBM",
+    "name": "Ora Banda Mining"
+  },
+  {
+    "symbol": "ORA",
+    "name": "Orora"
+  },
+  {
+    "symbol": "ORG",
+    "name": "Origin Energy"
+  },
+  {
+    "symbol": "ORI",
+    "name": "Orica"
+  },
+  {
+    "symbol": "PDI",
+    "name": "Predictive Discovery"
+  },
+  {
+    "symbol": "PDN",
+    "name": "Paladin Energy"
+  },
+  {
+    "symbol": "PLS",
+    "name": "PLS Group"
+  },
+  {
+    "symbol": "PME",
+    "name": "Pro Medicus"
+  },
+  {
+    "symbol": "PMV",
+    "name": "Premier Investments"
+  },
+  {
+    "symbol": "PNI",
+    "name": "Pinnacle Investment Management"
+  },
+  {
+    "symbol": "PPT",
+    "name": "Perpetual"
+  },
+  {
+    "symbol": "PRN",
+    "name": "Perenti"
+  },
+  {
+    "symbol": "PRU",
+    "name": "Perseus Mining"
+  },
+  {
+    "symbol": "PXA",
+    "name": "Pexa Group"
+  },
+  {
+    "symbol": "QAN",
+    "name": "Qantas"
+  },
+  {
+    "symbol": "QBE",
+    "name": "QBE Insurance"
+  },
+  {
+    "symbol": "QUB",
+    "name": "Qube Holdings"
+  },
+  {
+    "symbol": "RDX",
+    "name": "Redox"
+  },
+  {
+    "symbol": "REA",
+    "name": "REA Group"
+  },
+  {
+    "symbol": "REG",
+    "name": "Regis Healthcare"
+  },
+  {
+    "symbol": "REH",
+    "name": "Reece Group"
+  },
+  {
+    "symbol": "RGN",
+    "name": "Region Group"
+  },
+  {
+    "symbol": "RHC",
+    "name": "Ramsay Health Care"
+  },
+  {
+    "symbol": "RIO",
+    "name": "Rio Tinto"
+  },
+  {
+    "symbol": "RMD",
+    "name": "ResMed"
+  },
+  {
+    "symbol": "RMS",
+    "name": "Ramelius Resources"
+  },
+  {
+    "symbol": "RRL",
+    "name": "Regis Resources"
+  },
+  {
+    "symbol": "RSG",
+    "name": "Resolute Mining"
+  },
+  {
+    "symbol": "RWC",
+    "name": "Reliance Worldwide Corporation"
+  },
+  {
+    "symbol": "RYM",
+    "name": "Ryman Healthcare"
+  },
+  {
+    "symbol": "S32",
+    "name": "South32"
+  },
+  {
+    "symbol": "SCG",
+    "name": "Scentre Group"
+  },
+  {
+    "symbol": "SDF",
+    "name": "Steadfast Group"
+  },
+  {
+    "symbol": "SEK",
+    "name": "Seek"
+  },
+  {
+    "symbol": "SFR",
+    "name": "Sandfire Resources"
+  },
+  {
+    "symbol": "SGH",
+    "name": "SGH"
+  },
+  {
+    "symbol": "SGM",
+    "name": "Sims Metal"
+  },
+  {
+    "symbol": "SGP",
+    "name": "Stockland"
+  },
+  {
+    "symbol": "SHL",
+    "name": "Sonic Healthcare"
+  },
+  {
+    "symbol": "SIG",
+    "name": "Sigma Healthcare"
+  },
+  {
+    "symbol": "SMR",
+    "name": "Stanmore Resources"
+  },
+  {
+    "symbol": "SNZ",
+    "name": "Summerset Group Holdings"
+  },
+  {
+    "symbol": "SOL",
+    "name": "Soul Patts"
+  },
+  {
+    "symbol": "SPK",
+    "name": "Spark New Zealand"
+  },
+  {
+    "symbol": "STO",
+    "name": "Santos"
+  },
+  {
+    "symbol": "SUL",
+    "name": "Super Retail Group"
+  },
+  {
+    "symbol": "SUN",
+    "name": "Suncorp"
+  },
+  {
+    "symbol": "TAH",
+    "name": "Tabcorp"
+  },
+  {
+    "symbol": "TCL",
+    "name": "Transurban"
+  },
+  {
+    "symbol": "TLC",
+    "name": "The Lottery Corporation"
+  },
+  {
+    "symbol": "TLS",
+    "name": "Telstra"
+  },
+  {
+    "symbol": "TLX",
+    "name": "Telix Pharmaceuticals"
+  },
+  {
+    "symbol": "TNE",
+    "name": "TechnologyOne"
+  },
+  {
+    "symbol": "TPG",
+    "name": "TPG Telecom"
+  },
+  {
+    "symbol": "TUA",
+    "name": "Tuas"
+  },
+  {
+    "symbol": "TWE",
+    "name": "Treasury Wine Estates"
+  },
+  {
+    "symbol": "VAU",
+    "name": "Vault Minerals"
+  },
+  {
+    "symbol": "VCX",
+    "name": "Vicinity Centres"
+  },
+  {
+    "symbol": "VEA",
+    "name": "Viva Energy"
+  },
+  {
+    "symbol": "VGN",
+    "name": "Virgin Australia Holdings"
+  },
+  {
+    "symbol": "VNT",
+    "name": "Ventia Services Group"
+  },
+  {
+    "symbol": "WAF",
+    "name": "West African Resources"
+  },
+  {
+    "symbol": "WAM",
+    "name": "WAM Capital"
+  },
+  {
+    "symbol": "WBC",
+    "name": "Westpac"
+  },
+  {
+    "symbol": "WDS",
+    "name": "Woodside Energy Group"
+  },
+  {
+    "symbol": "WES",
+    "name": "Wesfarmers"
+  },
+  {
+    "symbol": "WGX",
+    "name": "Westgold Resources"
+  },
+  {
+    "symbol": "WHC",
+    "name": "Whitehaven Coal"
+  },
+  {
+    "symbol": "WLE",
+    "name": "WAM Leaders"
+  },
+  {
+    "symbol": "WOR",
+    "name": "Worley"
+  },
+  {
+    "symbol": "WOW",
+    "name": "Woolworths Group"
+  },
+  {
+    "symbol": "WTC",
+    "name": "Wisetech Global"
+  },
+  {
+    "symbol": "XRO",
+    "name": "Xero"
+  },
+  {
+    "symbol": "XYX",
+    "name": "Block, Inc."
+  },
+  {
+    "symbol": "YAL",
+    "name": "Yancoal Australia"
+  },
+  {
+    "symbol": "ZIM",
+    "name": "Zimplats Holdings"
+  },
+  {
+    "symbol": "ZIP",
+    "name": "Zip"
+  }
+]

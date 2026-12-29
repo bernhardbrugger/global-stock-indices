@@ -1,0 +1,242 @@
+[
+  {
+    "symbol": "ABX",
+    "name": "Barrick Mining Corporation"
+  },
+  {
+    "symbol": "AEM",
+    "name": "Agnico Eagle Mines Limited"
+  },
+  {
+    "symbol": "ATD",
+    "name": "Alimentation Couche-Tard Inc."
+  },
+  {
+    "symbol": "BAM",
+    "name": "Brookfield Asset Management Ltd."
+  },
+  {
+    "symbol": "BCE",
+    "name": "BCE Inc."
+  },
+  {
+    "symbol": "BIP.UN",
+    "name": "Brookfield Infrastructure Partners L.P."
+  },
+  {
+    "symbol": "BMO",
+    "name": "Bank of Montreal"
+  },
+  {
+    "symbol": "BN",
+    "name": "Brookfield Corporation"
+  },
+  {
+    "symbol": "BNS",
+    "name": "Bank of Nova Scotia"
+  },
+  {
+    "symbol": "CAE",
+    "name": "CAE Inc."
+  },
+  {
+    "symbol": "CCL.B",
+    "name": "CCL Industries Inc."
+  },
+  {
+    "symbol": "CCO",
+    "name": "Cameco Corporation"
+  },
+  {
+    "symbol": "CLS",
+    "name": "Celestica Inc."
+  },
+  {
+    "symbol": "CM",
+    "name": "Canadian Imperial Bank of Commerce"
+  },
+  {
+    "symbol": "CNQ",
+    "name": "Canadian Natural Resources Limited"
+  },
+  {
+    "symbol": "CNR",
+    "name": "Canadian National Railway Company"
+  },
+  {
+    "symbol": "CP",
+    "name": "Canadian Pacific Kansas City Limited"
+  },
+  {
+    "symbol": "CSU",
+    "name": "Constellation Software Inc."
+  },
+  {
+    "symbol": "CTC.A",
+    "name": "Canadian Tire Corporation Limited"
+  },
+  {
+    "symbol": "CVE",
+    "name": "Cenovus Energy Inc."
+  },
+  {
+    "symbol": "DOL",
+    "name": "Dollarama Inc."
+  },
+  {
+    "symbol": "EMA",
+    "name": "Emera Incorporated"
+  },
+  {
+    "symbol": "ENB",
+    "name": "Enbridge Inc."
+  },
+  {
+    "symbol": "FFH",
+    "name": "Fairfax Financial Holdings Limited"
+  },
+  {
+    "symbol": "FM",
+    "name": "First Quantum Minerals Ltd."
+  },
+  {
+    "symbol": "FNV",
+    "name": "Franco-Nevada Corporation"
+  },
+  {
+    "symbol": "FSV",
+    "name": "FirstService Corporation"
+  },
+  {
+    "symbol": "FTS",
+    "name": "Fortis Inc."
+  },
+  {
+    "symbol": "GIB.A",
+    "name": "CGI Inc."
+  },
+  {
+    "symbol": "GIL",
+    "name": "Gildan Activewear Inc."
+  },
+  {
+    "symbol": "H",
+    "name": "Hydro One Limited"
+  },
+  {
+    "symbol": "IFC",
+    "name": "Intact Financial Corporation"
+  },
+  {
+    "symbol": "IMO",
+    "name": "Imperial Oil Limited"
+  },
+  {
+    "symbol": "K",
+    "name": "Kinross Gold Corporation"
+  },
+  {
+    "symbol": "L",
+    "name": "Loblaw Companies Limited"
+  },
+  {
+    "symbol": "MFC",
+    "name": "Manulife Financial Corporation"
+  },
+  {
+    "symbol": "MG",
+    "name": "Magna International Inc."
+  },
+  {
+    "symbol": "MRU",
+    "name": "Metro Inc."
+  },
+  {
+    "symbol": "NA",
+    "name": "National Bank of Canada"
+  },
+  {
+    "symbol": "NTR",
+    "name": "Nutrien Ltd."
+  },
+  {
+    "symbol": "OTEX",
+    "name": "Open Text Corporation"
+  },
+  {
+    "symbol": "POW",
+    "name": "Power Corporation of Canada"
+  },
+  {
+    "symbol": "PPL",
+    "name": "Pembina Pipeline Corporation"
+  },
+  {
+    "symbol": "QSR",
+    "name": "Restaurant Brands International Inc."
+  },
+  {
+    "symbol": "RCI.B",
+    "name": "Rogers Communications Inc."
+  },
+  {
+    "symbol": "RY",
+    "name": "Royal Bank of Canada"
+  },
+  {
+    "symbol": "SAP",
+    "name": "Saputo Inc."
+  },
+  {
+    "symbol": "SHOP",
+    "name": "Shopify Inc."
+  },
+  {
+    "symbol": "SLF",
+    "name": "Sun Life Financial Inc."
+  },
+  {
+    "symbol": "SU",
+    "name": "Suncor Energy Inc."
+  },
+  {
+    "symbol": "T",
+    "name": "Telus Corporation"
+  },
+  {
+    "symbol": "TD",
+    "name": "Toronto-Dominion Bank"
+  },
+  {
+    "symbol": "TECK.B",
+    "name": "Teck Resources Limited"
+  },
+  {
+    "symbol": "TOU",
+    "name": "Tourmaline Oil Corp."
+  },
+  {
+    "symbol": "TRI",
+    "name": "Thomson Reuters Corporation"
+  },
+  {
+    "symbol": "TRP",
+    "name": "TC Energy Corporation"
+  },
+  {
+    "symbol": "WCN",
+    "name": "Waste Connections Inc."
+  },
+  {
+    "symbol": "WN",
+    "name": "George Weston Limited"
+  },
+  {
+    "symbol": "WPM",
+    "name": "Wheaton Precious Metals Corp."
+  },
+  {
+    "symbol": "WSP",
+    "name": "WSP Global Inc."
+  }
+]

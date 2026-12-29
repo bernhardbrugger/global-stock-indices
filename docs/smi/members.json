@@ -1,0 +1,82 @@
+[
+  {
+    "symbol": "ABBN",
+    "name": "ABB Ltd"
+  },
+  {
+    "symbol": "ALC",
+    "name": "Alcon Inc"
+  },
+  {
+    "symbol": "AMRZ",
+    "name": "Amrize AG"
+  },
+  {
+    "symbol": "CFR",
+    "name": "Compagnie Financière Richemont SA"
+  },
+  {
+    "symbol": "GALD",
+    "name": "Galderma"
+  },
+  {
+    "symbol": "GEBN",
+    "name": "Geberit AG"
+  },
+  {
+    "symbol": "GIVN",
+    "name": "Givaudan SA"
+  },
+  {
+    "symbol": "HOLN",
+    "name": "Holcim Limited"
+  },
+  {
+    "symbol": "LOGN",
+    "name": "Logitech International SA"
+  },
+  {
+    "symbol": "LONN",
+    "name": "Lonza Group AG"
+  },
+  {
+    "symbol": "NESN",
+    "name": "Nestlé SA"
+  },
+  {
+    "symbol": "NOVN",
+    "name": "Novartis International AG"
+  },
+  {
+    "symbol": "PGHN",
+    "name": "Partners Group Holding AG"
+  },
+  {
+    "symbol": "ROP",
+    "name": "Roche Holding AG"
+  },
+  {
+    "symbol": "SDZ",
+    "name": "Sandoz"
+  },
+  {
+    "symbol": "SIKA",
+    "name": "Sika AG"
+  },
+  {
+    "symbol": "SLHN",
+    "name": "Swiss Life Holding AG"
+  },
+  {
+    "symbol": "SREN",
+    "name": "Swiss Reinsurance Company Ltd"
+  },
+  {
+    "symbol": "UBSG",
+    "name": "UBS Group AG"
+  },
+  {
+    "symbol": "ZURN",
+    "name": "Zurich Insurance Group AG"
+  }
+]

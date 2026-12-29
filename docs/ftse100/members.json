@@ -1,0 +1,402 @@
+[
+  {
+    "symbol": "AAF",
+    "name": "Airtel Africa"
+  },
+  {
+    "symbol": "AAL",
+    "name": "Anglo American plc"
+  },
+  {
+    "symbol": "ABDN",
+    "name": "Aberdeen Group"
+  },
+  {
+    "symbol": "ABF",
+    "name": "Associated British Foods"
+  },
+  {
+    "symbol": "ADM",
+    "name": "Admiral Group"
+  },
+  {
+    "symbol": "ALW",
+    "name": "Alliance Witan"
+  },
+  {
+    "symbol": "AMC",
+    "name": "Airtel Mobile Commerce"
+  },
+  {
+    "symbol": "ANTO",
+    "name": "Antofagasta plc"
+  },
+  {
+    "symbol": "AUTO",
+    "name": "Autotrader Group"
+  },
+  {
+    "symbol": "AV",
+    "name": "Aviva"
+  },
+  {
+    "symbol": "AZN",
+    "name": "AstraZeneca"
+  },
+  {
+    "symbol": "BA",
+    "name": "BAE Systems"
+  },
+  {
+    "symbol": "BAB",
+    "name": "Babcock International"
+  },
+  {
+    "symbol": "BARC",
+    "name": "Barclays"
+  },
+  {
+    "symbol": "BATS",
+    "name": "British American Tobacco"
+  },
+  {
+    "symbol": "BBOX",
+    "name": "Tritax Big Box REIT"
+  },
+  {
+    "symbol": "BBY",
+    "name": "Balfour Beatty"
+  },
+  {
+    "symbol": "BGEO",
+    "name": "Lion Finance Group"
+  },
+  {
+    "symbol": "BLND",
+    "name": "British Land"
+  },
+  {
+    "symbol": "BNZL",
+    "name": "Bunzl"
+  },
+  {
+    "symbol": "BP",
+    "name": "BP"
+  },
+  {
+    "symbol": "BRBY",
+    "name": "Burberry Group"
+  },
+  {
+    "symbol": "BT.A",
+    "name": "BT Group"
+  },
+  {
+    "symbol": "BTRW",
+    "name": "Barratt Redrow"
+  },
+  {
+    "symbol": "CCC",
+    "name": "Computacenter"
+  },
+  {
+    "symbol": "CCEP",
+    "name": "Coca-Cola Europacific Partners"
+  },
+  {
+    "symbol": "CCH",
+    "name": "Coca-Cola HBC"
+  },
+  {
+    "symbol": "CNA",
+    "name": "Centrica"
+  },
+  {
+    "symbol": "CPG",
+    "name": "Compass Group"
+  },
+  {
+    "symbol": "CRDA",
+    "name": "Croda International"
+  },
+  {
+    "symbol": "CTEC",
+    "name": "Convatec"
+  },
+  {
+    "symbol": "DCC",
+    "name": "DCC Energy"
+  },
+  {
+    "symbol": "DGE",
+    "name": "Diageo"
+  },
+  {
+    "symbol": "DPLM",
+    "name": "Diploma"
+  },
+  {
+    "symbol": "EDV",
+    "name": "Endeavour Mining"
+  },
+  {
+    "symbol": "EXPN",
+    "name": "Experian"
+  },
+  {
+    "symbol": "EZJ",
+    "name": "EasyJet"
+  },
+  {
+    "symbol": "FCIT",
+    "name": "F & C Investment Trust"
+  },
+  {
+    "symbol": "FRES",
+    "name": "Fresnillo plc"
+  },
+  {
+    "symbol": "GAW",
+    "name": "Games Workshop"
+  },
+  {
+    "symbol": "GLEN",
+    "name": "Glencore"
+  },
+  {
+    "symbol": "GSK",
+    "name": "GSK plc"
+  },
+  {
+    "symbol": "HLMA",
+    "name": "Halma plc"
+  },
+  {
+    "symbol": "HLN",
+    "name": "Haleon"
+  },
+  {
+    "symbol": "HSBA",
+    "name": "HSBC"
+  },
+  {
+    "symbol": "HSX",
+    "name": "Hiscox"
+  },
+  {
+    "symbol": "HWDN",
+    "name": "Howdens Joinery"
+  },
+  {
+    "symbol": "IAG",
+    "name": "International Airlines Group"
+  },
+  {
+    "symbol": "ICG",
+    "name": "ICG"
+  },
+  {
+    "symbol": "IHG",
+    "name": "IHG Hotels & Resorts"
+  },
+  {
+    "symbol": "III",
+    "name": "3i"
+  },
+  {
+    "symbol": "IMB",
+    "name": "Imperial Brands"
+  },
+  {
+    "symbol": "IMI",
+    "name": "IMI"
+  },
+  {
+    "symbol": "INF",
+    "name": "Informa"
+  },
+  {
+    "symbol": "INVP",
+    "name": "Investec"
+  },
+  {
+    "symbol": "ITH",
+    "name": "Ithaca Energy"
+  },
+  {
+    "symbol": "ITRK",
+    "name": "Intertek"
+  },
+  {
+    "symbol": "JD",
+    "name": "JD Sports"
+  },
+  {
+    "symbol": "KGF",
+    "name": "Kingfisher plc"
+  },
+  {
+    "symbol": "LAND",
+    "name": "Land Securities"
+  },
+  {
+    "symbol": "LGEN",
+    "name": "Legal & General"
+  },
+  {
+    "symbol": "LLOY",
+    "name": "Lloyds Banking Group"
+  },
+  {
+    "symbol": "LMP",
+    "name": "LondonMetric Property"
+  },
+  {
+    "symbol": "LSEG",
+    "name": "London Stock Exchange Group"
+  },
+  {
+    "symbol": "MKS",
+    "name": "Marks & Spencer"
+  },
+  {
+    "symbol": "MNG",
+    "name": "M&G"
+  },
+  {
+    "symbol": "MRO",
+    "name": "Melrose Industries"
+  },
+  {
+    "symbol": "MTLN",
+    "name": "Metlen Energy & Metals"
+  },
+  {
+    "symbol": "NG",
+    "name": "National Grid plc"
+  },
+  {
+    "symbol": "NWG",
+    "name": "NatWest Group"
+  },
+  {
+    "symbol": "NXT",
+    "name": "Next plc"
+  },
+  {
+    "symbol": "PCT",
+    "name": "Polar Capital Technology Trust"
+  },
+  {
+    "symbol": "PRU",
+    "name": "Prudential plc"
+  },
+  {
+    "symbol": "PSH",
+    "name": "Pershing Square Holdings"
+  },
+  {
+    "symbol": "PSON",
+    "name": "Pearson plc"
+  },
+  {
+    "symbol": "REL",
+    "name": "RELX"
+  },
+  {
+    "symbol": "RIO",
+    "name": "Rio Tinto"
+  },
+  {
+    "symbol": "RKT",
+    "name": "Reckitt"
+  },
+  {
+    "symbol": "RR",
+    "name": "Rolls-Royce Holdings"
+  },
+  {
+    "symbol": "RTO",
+    "name": "Rentokil Initial"
+  },
+  {
+    "symbol": "SBRY",
+    "name": "Sainsbury's"
+  },
+  {
+    "symbol": "SDLF",
+    "name": "Standard Life"
+  },
+  {
+    "symbol": "SGE",
+    "name": "Sage Group"
+  },
+  {
+    "symbol": "SGRO",
+    "name": "Segro"
+  },
+  {
+    "symbol": "SHEL",
+    "name": "Shell plc"
+  },
+  {
+    "symbol": "SMIN",
+    "name": "Smiths Group"
+  },
+  {
+    "symbol": "SMT",
+    "name": "Scottish Mortgage Investment Trust"
+  },
+  {
+    "symbol": "SN",
+    "name": "Smith & Nephew"
+  },
+  {
+    "symbol": "SPX",
+    "name": "Spirax Group"
+  },
+  {
+    "symbol": "SSE",
+    "name": "SSE plc"
+  },
+  {
+    "symbol": "STAN",
+    "name": "Standard Chartered"
+  },
+  {
+    "symbol": "STJ",
+    "name": "St. James's Place"
+  },
+  {
+    "symbol": "SVT",
+    "name": "Severn Trent"
+  },
+  {
+    "symbol": "TSCO",
+    "name": "Tesco"
+  },
+  {
+    "symbol": "ULVR",
+    "name": "Unilever"
+  },
+  {
+    "symbol": "UU",
+    "name": "United Utilities"
+  },
+  {
+    "symbol": "VOD",
+    "name": "Vodafone Group"
+  },
+  {
+    "symbol": "WEIR",
+    "name": "Weir"
+  },
+  {
+    "symbol": "WPP",
+    "name": "WPP"
+  },
+  {
+    "symbol": "WTB",
+    "name": "Whitbread"
+  }
+]
