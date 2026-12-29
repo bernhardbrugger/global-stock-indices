@@ -1,7 +1,7 @@
 id,page,market,min,max
 sp500,List_of_S%26P_500_companies,US,500,510
-nasdaq100,Nasdaq-100,US,100,105
-djia,Dow_Jones_Industrial_Average,US,30,30
+nasdaq100,List_of_NASDAQ-100_companies,US,100,105
+djia,List_of_Dow_Jones_Industrial_Average_companies,US,30,30
 sp400,List_of_S%26P_400_companies,US,400,405
 sp600,List_of_S%26P_600_companies,US,600,610
 dax,DAX,DE,40,40
