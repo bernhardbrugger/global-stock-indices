@@ -1,0 +1,902 @@
+[
+  {
+    "symbol": "1332",
+    "name": "Nissui Corporation"
+  },
+  {
+    "symbol": "1605",
+    "name": "Inpex Corp."
+  },
+  {
+    "symbol": "1721",
+    "name": "Comsys Holdings Corp."
+  },
+  {
+    "symbol": "1801",
+    "name": "Taisei Corp."
+  },
+  {
+    "symbol": "1802",
+    "name": "Obayashi Corp."
+  },
+  {
+    "symbol": "1803",
+    "name": "Shimizu Corp."
+  },
+  {
+    "symbol": "1808",
+    "name": "Haseko Corp."
+  },
+  {
+    "symbol": "1812",
+    "name": "Kajima Corp."
+  },
+  {
+    "symbol": "1925",
+    "name": "Daiwa House Industry Co., Ltd."
+  },
+  {
+    "symbol": "1928",
+    "name": "Sekisui House, Ltd."
+  },
+  {
+    "symbol": "1963",
+    "name": "JGC Corporation"
+  },
+  {
+    "symbol": "2002",
+    "name": "Nisshin Seifun Group Inc."
+  },
+  {
+    "symbol": "2269",
+    "name": "Meiji Holdings Company, Limited"
+  },
+  {
+    "symbol": "2282",
+    "name": "NH Foods Ltd."
+  },
+  {
+    "symbol": "2413",
+    "name": "M3 Inc."
+  },
+  {
+    "symbol": "2432",
+    "name": "Dena Co., Ltd."
+  },
+  {
+    "symbol": "2501",
+    "name": "Sapporo Holdings Ltd."
+  },
+  {
+    "symbol": "2502",
+    "name": "Asahi Group Holdings, Ltd."
+  },
+  {
+    "symbol": "2503",
+    "name": "Kirin Holdings Co, Ltd"
+  },
+  {
+    "symbol": "2768",
+    "name": "Sojitz Corp."
+  },
+  {
+    "symbol": "2801",
+    "name": "Kikkoman Corp."
+  },
+  {
+    "symbol": "2802",
+    "name": "Ajinomoto Co., Inc."
+  },
+  {
+    "symbol": "285A",
+    "name": "Kioxia Holdings Corp."
+  },
+  {
+    "symbol": "2871",
+    "name": "Nichirei Corp."
+  },
+  {
+    "symbol": "2914",
+    "name": "Japan Tobacco Inc."
+  },
+  {
+    "symbol": "3086",
+    "name": "J. Front Retailing Co., Ltd."
+  },
+  {
+    "symbol": "3092",
+    "name": "ZOZO Co., Ltd"
+  },
+  {
+    "symbol": "3099",
+    "name": "Isetan Mitsukoshi Holdings Ltd."
+  },
+  {
+    "symbol": "3289",
+    "name": "Tokyu Land Corp."
+  },
+  {
+    "symbol": "3382",
+    "name": "Seven & I Holdings Co., Ltd."
+  },
+  {
+    "symbol": "3401",
+    "name": "Teijin Ltd."
+  },
+  {
+    "symbol": "3402",
+    "name": "Toray Industries, Inc."
+  },
+  {
+    "symbol": "3405",
+    "name": "Kuraray Co., Ltd."
+  },
+  {
+    "symbol": "3407",
+    "name": "Asahi Kasei Corp."
+  },
+  {
+    "symbol": "3436",
+    "name": "SUMCO Corp."
+  },
+  {
+    "symbol": "3659",
+    "name": "Nexon Co., Ltd."
+  },
+  {
+    "symbol": "3697",
+    "name": "SHIFT Inc."
+  },
+  {
+    "symbol": "3861",
+    "name": "Oji Holdings Corporation"
+  },
+  {
+    "symbol": "4004",
+    "name": "Resonac Corp."
+  },
+  {
+    "symbol": "4005",
+    "name": "Sumitomo Chemical Co., Ltd."
+  },
+  {
+    "symbol": "4021",
+    "name": "Nissan Chemical Industries, Ltd."
+  },
+  {
+    "symbol": "4042",
+    "name": "Tosoh Corp."
+  },
+  {
+    "symbol": "4043",
+    "name": "Tokuyama Corporation"
+  },
+  {
+    "symbol": "4061",
+    "name": "Denka Co., Ltd."
+  },
+  {
+    "symbol": "4063",
+    "name": "Shin-Etsu Chemical Co., Ltd."
+  },
+  {
+    "symbol": "4151",
+    "name": "Kyowa Hakko Kirin Co., Ltd."
+  },
+  {
+    "symbol": "4183",
+    "name": "Mitsui Chemicals, Inc."
+  },
+  {
+    "symbol": "4188",
+    "name": "Mitsubishi Chemical Holdings Corp."
+  },
+  {
+    "symbol": "4208",
+    "name": "Ube Industries, Ltd."
+  },
+  {
+    "symbol": "4307",
+    "name": "Nomura Research Institute Ltd."
+  },
+  {
+    "symbol": "4324",
+    "name": "Dentsu Inc."
+  },
+  {
+    "symbol": "4385",
+    "name": "Mercari Inc."
+  },
+  {
+    "symbol": "4452",
+    "name": "Kao Corp."
+  },
+  {
+    "symbol": "4502",
+    "name": "Takeda Pharmaceutical Company Limited"
+  },
+  {
+    "symbol": "4503",
+    "name": "Astellas Pharma Inc."
+  },
+  {
+    "symbol": "4506",
+    "name": "Sumitomo Dainippon Pharma Co., Ltd."
+  },
+  {
+    "symbol": "4507",
+    "name": "Shionogi & Co., Ltd."
+  },
+  {
+    "symbol": "4519",
+    "name": "Chugai Pharmaceutical Co., Ltd."
+  },
+  {
+    "symbol": "4523",
+    "name": "Eisai Co., Ltd."
+  },
+  {
+    "symbol": "4543",
+    "name": "Terumo Corp."
+  },
+  {
+    "symbol": "4568",
+    "name": "Daiichi Sankyo Company, Limited"
+  },
+  {
+    "symbol": "4578",
+    "name": "Otsuka Holdings Co., Ltd."
+  },
+  {
+    "symbol": "4661",
+    "name": "Oriental Land Co., Ltd."
+  },
+  {
+    "symbol": "4689",
+    "name": "LY Corporation"
+  },
+  {
+    "symbol": "4704",
+    "name": "Trend Micro Inc."
+  },
+  {
+    "symbol": "4751",
+    "name": "CyberAgent Inc."
+  },
+  {
+    "symbol": "4755",
+    "name": "Rakuten Inc."
+  },
+  {
+    "symbol": "4901",
+    "name": "Fujifilm Holdings Corp."
+  },
+  {
+    "symbol": "4902",
+    "name": "Konica Minolta Holdings, Inc."
+  },
+  {
+    "symbol": "4911",
+    "name": "Shiseido Co., Ltd."
+  },
+  {
+    "symbol": "5019",
+    "name": "Idemitsu Kosan Co., Ltd"
+  },
+  {
+    "symbol": "5020",
+    "name": "Eneos Holdings"
+  },
+  {
+    "symbol": "5101",
+    "name": "The Yokohama Rubber Co., Ltd."
+  },
+  {
+    "symbol": "5108",
+    "name": "Bridgestone Corp."
+  },
+  {
+    "symbol": "5201",
+    "name": "AGC Inc."
+  },
+  {
+    "symbol": "5214",
+    "name": "Nippon Electric Glass Co., Ltd."
+  },
+  {
+    "symbol": "5233",
+    "name": "Taiheiyo Cement Corp."
+  },
+  {
+    "symbol": "5301",
+    "name": "Tokai Carbon Co., Ltd."
+  },
+  {
+    "symbol": "5332",
+    "name": "Toto Ltd."
+  },
+  {
+    "symbol": "5333",
+    "name": "NGK Insulators, Ltd."
+  },
+  {
+    "symbol": "5401",
+    "name": "Nippon Steel Corp."
+  },
+  {
+    "symbol": "5406",
+    "name": "Kobe Steel, Ltd."
+  },
+  {
+    "symbol": "5411",
+    "name": "JFE Holdings, Inc."
+  },
+  {
+    "symbol": "543A",
+    "name": "Archion Corp."
+  },
+  {
+    "symbol": "5631",
+    "name": "The Japan Steel Works, Ltd."
+  },
+  {
+    "symbol": "5706",
+    "name": "Mitsui Mining & Smelting Co., Ltd."
+  },
+  {
+    "symbol": "5711",
+    "name": "Mitsubishi Materials Corp."
+  },
+  {
+    "symbol": "5713",
+    "name": "Sumitomo Metal Mining Co., Ltd."
+  },
+  {
+    "symbol": "5714",
+    "name": "Dowa Holdings Co., Ltd."
+  },
+  {
+    "symbol": "5801",
+    "name": "The Furukawa Electric Co., Ltd."
+  },
+  {
+    "symbol": "5802",
+    "name": "Sumitomo Electric Industries, Ltd."
+  },
+  {
+    "symbol": "5803",
+    "name": "Fujikura Ltd."
+  },
+  {
+    "symbol": "5831",
+    "name": "Shizuoka Financial Group"
+  },
+  {
+    "symbol": "6098",
+    "name": "Recruit Holdings Co., Ltd."
+  },
+  {
+    "symbol": "6103",
+    "name": "Okuma Holdings, Inc."
+  },
+  {
+    "symbol": "6113",
+    "name": "Amada Co. Ltd."
+  },
+  {
+    "symbol": "6146",
+    "name": "Disco Corporation Ltd."
+  },
+  {
+    "symbol": "6178",
+    "name": "Japan Post Holdings Co., Ltd."
+  },
+  {
+    "symbol": "6273",
+    "name": "SMC Corporation"
+  },
+  {
+    "symbol": "6301",
+    "name": "Komatsu Ltd."
+  },
+  {
+    "symbol": "6302",
+    "name": "Sumitomo Heavy Industries, Ltd."
+  },
+  {
+    "symbol": "6305",
+    "name": "Hitachi Construction Machinery Co., Ltd."
+  },
+  {
+    "symbol": "6326",
+    "name": "Kubota Corp."
+  },
+  {
+    "symbol": "6361",
+    "name": "Ebara Corp."
+  },
+  {
+    "symbol": "6367",
+    "name": "Daikin Industries, Ltd."
+  },
+  {
+    "symbol": "6471",
+    "name": "NSK Ltd."
+  },
+  {
+    "symbol": "6472",
+    "name": "NTN Corp."
+  },
+  {
+    "symbol": "6473",
+    "name": "JTEKT Corp."
+  },
+  {
+    "symbol": "6479",
+    "name": "MinebeaMitsumi, Inc."
+  },
+  {
+    "symbol": "6501",
+    "name": "Hitachi, Ltd."
+  },
+  {
+    "symbol": "6503",
+    "name": "Mitsubishi Electric Corp."
+  },
+  {
+    "symbol": "6504",
+    "name": "Fuji Electric Co., Ltd."
+  },
+  {
+    "symbol": "6506",
+    "name": "Yaskawa Electric Corporation, Limited"
+  },
+  {
+    "symbol": "6526",
+    "name": "Socionext Inc."
+  },
+  {
+    "symbol": "6532",
+    "name": "Baycurrent Inc."
+  },
+  {
+    "symbol": "6594",
+    "name": "Nidec"
+  },
+  {
+    "symbol": "6645",
+    "name": "Omron Corp."
+  },
+  {
+    "symbol": "6701",
+    "name": "NEC Corp."
+  },
+  {
+    "symbol": "6702",
+    "name": "Fujitsu Ltd."
+  },
+  {
+    "symbol": "6723",
+    "name": "Renesas Electronics"
+  },
+  {
+    "symbol": "6724",
+    "name": "Seiko Epson Corp."
+  },
+  {
+    "symbol": "6752",
+    "name": "Panasonic Corp."
+  },
+  {
+    "symbol": "6753",
+    "name": "Sharp Corporation"
+  },
+  {
+    "symbol": "6758",
+    "name": "Sony Corp."
+  },
+  {
+    "symbol": "6762",
+    "name": "TDK Corp."
+  },
+  {
+    "symbol": "6770",
+    "name": "Alps Alpine Co., Ltd."
+  },
+  {
+    "symbol": "6841",
+    "name": "Yokogawa Electric Corp."
+  },
+  {
+    "symbol": "6857",
+    "name": "Advantest Corp."
+  },
+  {
+    "symbol": "6861",
+    "name": "Keyence Corp."
+  },
+  {
+    "symbol": "6902",
+    "name": "Denso Corp."
+  },
+  {
+    "symbol": "6920",
+    "name": "Lasertec"
+  },
+  {
+    "symbol": "6954",
+    "name": "FANUC Corp."
+  },
+  {
+    "symbol": "6963",
+    "name": "Rohm Co., Ltd."
+  },
+  {
+    "symbol": "6971",
+    "name": "Kyocera Corp."
+  },
+  {
+    "symbol": "6976",
+    "name": "Taiyo Yuden Co., Ltd."
+  },
+  {
+    "symbol": "6981",
+    "name": "Murata Manufacturing Co., Ltd."
+  },
+  {
+    "symbol": "6988",
+    "name": "Nitto Denko"
+  },
+  {
+    "symbol": "7004",
+    "name": "Kanadevia Corp."
+  },
+  {
+    "symbol": "7011",
+    "name": "Mitsubishi Heavy Industries, Ltd."
+  },
+  {
+    "symbol": "7012",
+    "name": "Kawasaki Heavy Industries, Ltd."
+  },
+  {
+    "symbol": "7013",
+    "name": "IHI Corp."
+  },
+  {
+    "symbol": "7186",
+    "name": "Yokohama Financial Group"
+  },
+  {
+    "symbol": "7201",
+    "name": "Nissan Motor Co., Ltd."
+  },
+  {
+    "symbol": "7202",
+    "name": "Isuzu Motors Ltd."
+  },
+  {
+    "symbol": "7203",
+    "name": "Toyota Motor Corp."
+  },
+  {
+    "symbol": "7211",
+    "name": "Mitsubishi Motors Corp."
+  },
+  {
+    "symbol": "7261",
+    "name": "Mazda Motor Corp."
+  },
+  {
+    "symbol": "7267",
+    "name": "Honda Motor Co., Ltd."
+  },
+  {
+    "symbol": "7269",
+    "name": "Suzuki Motor Corp."
+  },
+  {
+    "symbol": "7270",
+    "name": "Subaru Corp."
+  },
+  {
+    "symbol": "7272",
+    "name": "Yamaha Motor Company, Ltd."
+  },
+  {
+    "symbol": "7453",
+    "name": "Muji Co., Ltd"
+  },
+  {
+    "symbol": "7532",
+    "name": "Pan Pacific International Holdings Corp."
+  },
+  {
+    "symbol": "7731",
+    "name": "Nikon Corp."
+  },
+  {
+    "symbol": "7733",
+    "name": "Olympus Corp."
+  },
+  {
+    "symbol": "7735",
+    "name": "SCREEN Holdings"
+  },
+  {
+    "symbol": "7741",
+    "name": "Hoya Corporation"
+  },
+  {
+    "symbol": "7751",
+    "name": "Canon Inc."
+  },
+  {
+    "symbol": "7752",
+    "name": "Ricoh Co., Ltd."
+  },
+  {
+    "symbol": "7832",
+    "name": "Bandai Namco Holdings, Inc."
+  },
+  {
+    "symbol": "7911",
+    "name": "Toppan Printing Co., Ltd."
+  },
+  {
+    "symbol": "7912",
+    "name": "Dai Nippon Printing Co., Ltd."
+  },
+  {
+    "symbol": "7951",
+    "name": "Yamaha Corporation"
+  },
+  {
+    "symbol": "7974",
+    "name": "Nintendo Co., Ltd."
+  },
+  {
+    "symbol": "8001",
+    "name": "Itochu Corp."
+  },
+  {
+    "symbol": "8002",
+    "name": "Marubeni Corp."
+  },
+  {
+    "symbol": "8015",
+    "name": "Toyota Tsusho Corp."
+  },
+  {
+    "symbol": "8031",
+    "name": "Mitsui & Co., Ltd."
+  },
+  {
+    "symbol": "8035",
+    "name": "Tokyo Electron Ltd."
+  },
+  {
+    "symbol": "8053",
+    "name": "Sumitomo Corp."
+  },
+  {
+    "symbol": "8058",
+    "name": "Mitsubishi Corp."
+  },
+  {
+    "symbol": "8233",
+    "name": "Takashimaya Co., Ltd."
+  },
+  {
+    "symbol": "8252",
+    "name": "Marui Group Co., Ltd."
+  },
+  {
+    "symbol": "8253",
+    "name": "Credit Saison Co., Ltd."
+  },
+  {
+    "symbol": "8267",
+    "name": "Aeon Co., Ltd."
+  },
+  {
+    "symbol": "8304",
+    "name": "Aozora Bank, Ltd."
+  },
+  {
+    "symbol": "8306",
+    "name": "Mitsubishi UFJ Financial Group, Inc."
+  },
+  {
+    "symbol": "8308",
+    "name": "Resona Holdings, Inc."
+  },
+  {
+    "symbol": "8309",
+    "name": "Sumitomo Mitsui Trust Holdings, Inc."
+  },
+  {
+    "symbol": "8316",
+    "name": "Sumitomo Mitsui Financial Group, Inc."
+  },
+  {
+    "symbol": "8331",
+    "name": "The Chiba Bank, Ltd."
+  },
+  {
+    "symbol": "8354",
+    "name": "Fukuoka Financial Group, Inc."
+  },
+  {
+    "symbol": "8411",
+    "name": "Mizuho Financial Group, Inc."
+  },
+  {
+    "symbol": "8591",
+    "name": "Orix Co."
+  },
+  {
+    "symbol": "8601",
+    "name": "Daiwa Securities Group Inc."
+  },
+  {
+    "symbol": "8604",
+    "name": "Nomura Holdings, Inc."
+  },
+  {
+    "symbol": "8630",
+    "name": "Sompo Holdings, Inc."
+  },
+  {
+    "symbol": "8697",
+    "name": "Japan Exchange Group Inc."
+  },
+  {
+    "symbol": "8725",
+    "name": "MS&AD Insurance Group, Inc."
+  },
+  {
+    "symbol": "8750",
+    "name": "Dai-ichi Life Insurance Company, Limited"
+  },
+  {
+    "symbol": "8766",
+    "name": "Tokio Marine Holdings, Inc."
+  },
+  {
+    "symbol": "8795",
+    "name": "T&D Holdings, Inc."
+  },
+  {
+    "symbol": "8801",
+    "name": "Mitsui Fudosan Co., Ltd"
+  },
+  {
+    "symbol": "8802",
+    "name": "Mitsubishi Estate Co., Ltd."
+  },
+  {
+    "symbol": "8804",
+    "name": "Tokyo Tatemono Co., Ltd."
+  },
+  {
+    "symbol": "8830",
+    "name": "Sumitomo Realty & Development Co., Ltd."
+  },
+  {
+    "symbol": "9001",
+    "name": "Tobu Railway Co., Ltd."
+  },
+  {
+    "symbol": "9005",
+    "name": "Tokyu Corp."
+  },
+  {
+    "symbol": "9007",
+    "name": "Odakyu Electric Railway Co., Ltd."
+  },
+  {
+    "symbol": "9008",
+    "name": "Keio Corp."
+  },
+  {
+    "symbol": "9009",
+    "name": "Keisei Electric Railway Co., Ltd."
+  },
+  {
+    "symbol": "9020",
+    "name": "East Japan Railway Company"
+  },
+  {
+    "symbol": "9021",
+    "name": "West Japan Railway Company"
+  },
+  {
+    "symbol": "9022",
+    "name": "Central Japan Railway Company"
+  },
+  {
+    "symbol": "9064",
+    "name": "Yamato Holdings Co., Ltd."
+  },
+  {
+    "symbol": "9101",
+    "name": "Nippon Yusen K.K."
+  },
+  {
+    "symbol": "9104",
+    "name": "Mitsui O.S.K. Lines, Ltd."
+  },
+  {
+    "symbol": "9107",
+    "name": "Kawasaki Kisen Kaisha, Ltd."
+  },
+  {
+    "symbol": "9147",
+    "name": "Nippon Express Holdings Inc."
+  },
+  {
+    "symbol": "9201",
+    "name": "Japan Airlines Co., Ltd."
+  },
+  {
+    "symbol": "9202",
+    "name": "ANA Holdings Inc."
+  },
+  {
+    "symbol": "9432",
+    "name": "Nippon Telegraph & Telephone Corp."
+  },
+  {
+    "symbol": "9433",
+    "name": "KDDI Corp."
+  },
+  {
+    "symbol": "9434",
+    "name": "SoftBank Corp."
+  },
+  {
+    "symbol": "9501",
+    "name": "Tokyo Electric Power Company Holdings, Incorporated"
+  },
+  {
+    "symbol": "9502",
+    "name": "Chubu Electric Power Co., Inc."
+  },
+  {
+    "symbol": "9503",
+    "name": "The Kansai Electric Power Co., Inc."
+  },
+  {
+    "symbol": "9531",
+    "name": "Tokyo Gas Co., Ltd."
+  },
+  {
+    "symbol": "9532",
+    "name": "Osaka Gas Co., Ltd."
+  },
+  {
+    "symbol": "9602",
+    "name": "Toho Co., Ltd."
+  },
+  {
+    "symbol": "9735",
+    "name": "Secom Co., Ltd."
+  },
+  {
+    "symbol": "9766",
+    "name": "Konami Corp."
+  },
+  {
+    "symbol": "9843",
+    "name": "Nitori Holdings Co., Ltd."
+  },
+  {
+    "symbol": "9983",
+    "name": "Fast Retailing Co., Ltd."
+  },
+  {
+    "symbol": "9984",
+    "name": "SoftBank Group Corp."
+  }
+]

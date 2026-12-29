@@ -12,7 +12,9 @@
     "name": "Apple Inc.",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100",
+      "djia"
     ]
   },
   {
@@ -28,7 +30,8 @@
     "name": "Airbnb",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -60,7 +63,8 @@
     "name": "Adobe Inc.",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -68,7 +72,8 @@
     "name": "Analog Devices",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -84,7 +89,8 @@
     "name": "Automatic Data Processing",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -92,7 +98,8 @@
     "name": "Autodesk",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -108,7 +115,8 @@
     "name": "American Electric Power",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -188,7 +196,8 @@
     "name": "Applied Materials",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -204,7 +213,8 @@
     "name": "Advanced Micro Devices",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -220,7 +230,9 @@
     "name": "Amgen",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100",
+      "djia"
     ]
   },
   {
@@ -244,7 +256,9 @@
     "name": "Amazon",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100",
+      "djia"
     ]
   },
   {
@@ -308,7 +322,8 @@
     "name": "AppLovin",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -340,7 +355,8 @@
     "name": "Broadcom",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -364,7 +380,8 @@
     "name": "Axon Enterprise",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -372,7 +389,8 @@
     "name": "American Express",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -388,7 +406,8 @@
     "name": "Boeing",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -476,7 +495,8 @@
     "name": "Booking Holdings",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -484,7 +504,8 @@
     "name": "Baker Hughes",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -596,7 +617,8 @@
     "name": "Caterpillar Inc.",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -644,7 +666,8 @@
     "name": "Cadence Design Systems",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -660,7 +683,8 @@
     "name": "Constellation Energy",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -748,7 +772,8 @@
     "name": "Comcast",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -852,7 +877,8 @@
     "name": "Costco",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -868,7 +894,8 @@
     "name": "Copart",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -900,7 +927,8 @@
     "name": "Salesforce",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -908,7 +936,8 @@
     "name": "CrowdStrike",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -916,7 +945,9 @@
     "name": "Cisco",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100",
+      "djia"
     ]
   },
   {
@@ -932,7 +963,8 @@
     "name": "CSX Corporation",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -940,7 +972,8 @@
     "name": "Cintas",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -972,7 +1005,8 @@
     "name": "Chevron Corporation",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -996,7 +1030,8 @@
     "name": "DoorDash",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1012,7 +1047,8 @@
     "name": "Datadog",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1076,7 +1112,8 @@
     "name": "Walt Disney Company (The)",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -1348,7 +1385,8 @@
     "name": "Exelon",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1396,7 +1434,8 @@
     "name": "Diamondback Energy",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1404,7 +1443,8 @@
     "name": "Fastenal",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1548,7 +1588,8 @@
     "name": "Fortinet",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1588,7 +1629,8 @@
     "name": "GE HealthCare",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1612,7 +1654,8 @@
     "name": "Gilead Sciences",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1644,7 +1687,8 @@
     "name": "General Motors",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1660,7 +1704,8 @@
     "name": "Alphabet Inc. (Class C)",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1668,7 +1713,9 @@
     "name": "Alphabet Inc. (Class A)",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100",
+      "djia"
     ]
   },
   {
@@ -1700,7 +1747,8 @@
     "name": "Goldman Sachs",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -1748,7 +1796,8 @@
     "name": "Home Depot (The)",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -1772,7 +1821,8 @@
     "name": "Hilton Worldwide",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1780,7 +1830,9 @@
     "name": "Honeywell Technologies",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100",
+      "djia"
     ]
   },
   {
@@ -1788,7 +1840,8 @@
     "name": "Honeywell Aerospace",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1884,7 +1937,8 @@
     "name": "IBM",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -1900,7 +1954,8 @@
     "name": "Idexx Laboratories",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1940,7 +1995,8 @@
     "name": "Intel",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1948,7 +2004,8 @@
     "name": "Intuit",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -1996,7 +2053,8 @@
     "name": "Intuitive Surgical",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2068,7 +2126,8 @@
     "name": "Johnson & Johnson",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -2076,7 +2135,8 @@
     "name": "JPMorgan Chase",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -2084,7 +2144,8 @@
     "name": "Keurig Dr Pepper",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2132,7 +2193,8 @@
     "name": "KLA Corporation",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2140,7 +2202,8 @@
     "name": "Kimberly-Clark",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2156,7 +2219,8 @@
     "name": "Coca-Cola Company (The)",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -2220,7 +2284,8 @@
     "name": "Linde plc",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2228,7 +2293,8 @@
     "name": "Lumentum",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2276,7 +2342,8 @@
     "name": "Lam Research",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2340,7 +2407,8 @@
     "name": "Marriott International",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2356,7 +2424,8 @@
     "name": "McDonald's",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -2388,7 +2457,8 @@
     "name": "Mondelez International",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2412,7 +2482,8 @@
     "name": "Meta Platforms",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2444,7 +2515,8 @@
     "name": "3M",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -2452,7 +2524,8 @@
     "name": "Monster Beverage",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2476,7 +2549,8 @@
     "name": "Monolithic Power Systems",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2484,7 +2558,8 @@
     "name": "Merck & Co.",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -2492,7 +2567,8 @@
     "name": "Moderna",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2508,7 +2584,8 @@
     "name": "Marvell Technology",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2532,7 +2609,9 @@
     "name": "Microsoft",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100",
+      "djia"
     ]
   },
   {
@@ -2564,7 +2643,8 @@
     "name": "Micron Technology",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2612,7 +2692,8 @@
     "name": "Netflix",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2628,7 +2709,8 @@
     "name": "Nike, Inc.",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -2692,7 +2774,9 @@
     "name": "Nvidia",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100",
+      "djia"
     ]
   },
   {
@@ -2724,7 +2808,8 @@
     "name": "NXP Semiconductors",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2788,7 +2873,8 @@
     "name": "O'Reilly Automotive",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2820,7 +2906,8 @@
     "name": "Palo Alto Networks",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2828,7 +2915,8 @@
     "name": "Paychex",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2836,7 +2924,8 @@
     "name": "Paccar",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2860,7 +2949,8 @@
     "name": "PepsiCo",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -2884,7 +2974,8 @@
     "name": "Procter & Gamble",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -2932,7 +3023,8 @@
     "name": "Palantir Technologies",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3036,7 +3128,8 @@
     "name": "PayPal",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3052,7 +3145,8 @@
     "name": "Qualcomm",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3084,7 +3178,8 @@
     "name": "Regeneron Pharmaceuticals",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3156,7 +3251,8 @@
     "name": "Roper Technologies",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3164,7 +3260,8 @@
     "name": "Ross Stores",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3204,7 +3301,8 @@
     "name": "Starbucks",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3220,7 +3318,8 @@
     "name": "Sherwin-Williams",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -3276,7 +3375,8 @@
     "name": "Sandisk",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3284,7 +3384,8 @@
     "name": "Synopsys",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3356,7 +3457,8 @@
     "name": "Seagate Technology",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3452,7 +3554,8 @@
     "name": "Teradyne",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3500,7 +3603,8 @@
     "name": "T-Mobile US",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3548,7 +3652,8 @@
     "name": "Travelers Companies (The)",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -3564,7 +3669,8 @@
     "name": "Tesla, Inc.",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3588,7 +3694,8 @@
     "name": "Take-Two Interactive",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3604,7 +3711,8 @@
     "name": "Texas Instruments",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3668,7 +3776,8 @@
     "name": "UnitedHealth Group",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -3708,7 +3817,8 @@
     "name": "Visa Inc.",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "djia"
     ]
   },
   {
@@ -3788,7 +3898,8 @@
     "name": "Vertex Pharmaceuticals",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3852,7 +3963,8 @@
     "name": "Workday, Inc.",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3860,7 +3972,8 @@
     "name": "Western Digital",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -3908,7 +4021,9 @@
     "name": "Walmart",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100",
+      "djia"
     ]
   },
   {
@@ -3964,7 +4079,8 @@
     "name": "Xcel Energy",
     "market": "US",
     "indices": [
-      "sp500"
+      "sp500",
+      "nasdaq100"
     ]
   },
   {
@@ -4021,6 +4137,126 @@
     "market": "US",
     "indices": [
       "sp500"
+    ]
+  },
+  {
+    "symbol": "ALAB",
+    "name": "Astera Labs",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "ANT",
+    "name": "Anthropic",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "ARM",
+    "name": "Arm Holdings",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "ASML",
+    "name": "ASML Holding",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "CCEP",
+    "name": "Coca-Cola Europacific Partners",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "FER",
+    "name": "Ferrovial",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "MDLN",
+    "name": "Medline Inc.",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "MELI",
+    "name": "Mercado Libre",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "MSTR",
+    "name": "MicroStrategy",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "NBIS",
+    "name": "Nebius Group",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "PDD",
+    "name": "PDD Holdings",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "RKLB",
+    "name": "Rocket Lab",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "SHOP",
+    "name": "Shopify",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "SPCX",
+    "name": "SpaceX",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
+    ]
+  },
+  {
+    "symbol": "TRI",
+    "name": "Thomson Reuters",
+    "market": "US",
+    "indices": [
+      "nasdaq100"
     ]
   },
   {
@@ -14490,6 +14726,1806 @@
     "market": "ES",
     "indices": [
       "ibex35"
+    ]
+  },
+  {
+    "symbol": "1332",
+    "name": "Nissui Corporation",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "1605",
+    "name": "Inpex Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "1721",
+    "name": "Comsys Holdings Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "1801",
+    "name": "Taisei Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "1802",
+    "name": "Obayashi Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "1803",
+    "name": "Shimizu Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "1808",
+    "name": "Haseko Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "1812",
+    "name": "Kajima Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "1925",
+    "name": "Daiwa House Industry Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "1928",
+    "name": "Sekisui House, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "1963",
+    "name": "JGC Corporation",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2002",
+    "name": "Nisshin Seifun Group Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2269",
+    "name": "Meiji Holdings Company, Limited",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2282",
+    "name": "NH Foods Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2413",
+    "name": "M3 Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2432",
+    "name": "Dena Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2501",
+    "name": "Sapporo Holdings Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2502",
+    "name": "Asahi Group Holdings, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2503",
+    "name": "Kirin Holdings Co, Ltd",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2768",
+    "name": "Sojitz Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2801",
+    "name": "Kikkoman Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2802",
+    "name": "Ajinomoto Co., Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "285A",
+    "name": "Kioxia Holdings Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2871",
+    "name": "Nichirei Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "2914",
+    "name": "Japan Tobacco Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3086",
+    "name": "J. Front Retailing Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3092",
+    "name": "ZOZO Co., Ltd",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3099",
+    "name": "Isetan Mitsukoshi Holdings Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3289",
+    "name": "Tokyu Land Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3382",
+    "name": "Seven & I Holdings Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3401",
+    "name": "Teijin Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3402",
+    "name": "Toray Industries, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3405",
+    "name": "Kuraray Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3407",
+    "name": "Asahi Kasei Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3436",
+    "name": "SUMCO Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3659",
+    "name": "Nexon Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3697",
+    "name": "SHIFT Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "3861",
+    "name": "Oji Holdings Corporation",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4004",
+    "name": "Resonac Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4005",
+    "name": "Sumitomo Chemical Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4021",
+    "name": "Nissan Chemical Industries, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4042",
+    "name": "Tosoh Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4043",
+    "name": "Tokuyama Corporation",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4061",
+    "name": "Denka Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4063",
+    "name": "Shin-Etsu Chemical Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4151",
+    "name": "Kyowa Hakko Kirin Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4183",
+    "name": "Mitsui Chemicals, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4188",
+    "name": "Mitsubishi Chemical Holdings Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4208",
+    "name": "Ube Industries, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4307",
+    "name": "Nomura Research Institute Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4324",
+    "name": "Dentsu Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4385",
+    "name": "Mercari Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4452",
+    "name": "Kao Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4502",
+    "name": "Takeda Pharmaceutical Company Limited",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4503",
+    "name": "Astellas Pharma Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4506",
+    "name": "Sumitomo Dainippon Pharma Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4507",
+    "name": "Shionogi & Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4519",
+    "name": "Chugai Pharmaceutical Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4523",
+    "name": "Eisai Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4543",
+    "name": "Terumo Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4568",
+    "name": "Daiichi Sankyo Company, Limited",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4578",
+    "name": "Otsuka Holdings Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4661",
+    "name": "Oriental Land Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4689",
+    "name": "LY Corporation",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4704",
+    "name": "Trend Micro Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4751",
+    "name": "CyberAgent Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4755",
+    "name": "Rakuten Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4901",
+    "name": "Fujifilm Holdings Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4902",
+    "name": "Konica Minolta Holdings, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "4911",
+    "name": "Shiseido Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5019",
+    "name": "Idemitsu Kosan Co., Ltd",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5020",
+    "name": "Eneos Holdings",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5101",
+    "name": "The Yokohama Rubber Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5108",
+    "name": "Bridgestone Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5201",
+    "name": "AGC Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5214",
+    "name": "Nippon Electric Glass Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5233",
+    "name": "Taiheiyo Cement Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5301",
+    "name": "Tokai Carbon Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5332",
+    "name": "Toto Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5333",
+    "name": "NGK Insulators, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5401",
+    "name": "Nippon Steel Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5406",
+    "name": "Kobe Steel, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5411",
+    "name": "JFE Holdings, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "543A",
+    "name": "Archion Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5631",
+    "name": "The Japan Steel Works, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5706",
+    "name": "Mitsui Mining & Smelting Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5711",
+    "name": "Mitsubishi Materials Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5713",
+    "name": "Sumitomo Metal Mining Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5714",
+    "name": "Dowa Holdings Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5801",
+    "name": "The Furukawa Electric Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5802",
+    "name": "Sumitomo Electric Industries, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5803",
+    "name": "Fujikura Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "5831",
+    "name": "Shizuoka Financial Group",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6098",
+    "name": "Recruit Holdings Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6103",
+    "name": "Okuma Holdings, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6113",
+    "name": "Amada Co. Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6146",
+    "name": "Disco Corporation Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6178",
+    "name": "Japan Post Holdings Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6273",
+    "name": "SMC Corporation",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6301",
+    "name": "Komatsu Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6302",
+    "name": "Sumitomo Heavy Industries, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6305",
+    "name": "Hitachi Construction Machinery Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6326",
+    "name": "Kubota Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6361",
+    "name": "Ebara Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6367",
+    "name": "Daikin Industries, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6471",
+    "name": "NSK Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6472",
+    "name": "NTN Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6473",
+    "name": "JTEKT Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6479",
+    "name": "MinebeaMitsumi, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6501",
+    "name": "Hitachi, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6503",
+    "name": "Mitsubishi Electric Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6504",
+    "name": "Fuji Electric Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6506",
+    "name": "Yaskawa Electric Corporation, Limited",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6526",
+    "name": "Socionext Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6532",
+    "name": "Baycurrent Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6594",
+    "name": "Nidec",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6645",
+    "name": "Omron Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6701",
+    "name": "NEC Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6702",
+    "name": "Fujitsu Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6723",
+    "name": "Renesas Electronics",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6724",
+    "name": "Seiko Epson Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6752",
+    "name": "Panasonic Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6753",
+    "name": "Sharp Corporation",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6758",
+    "name": "Sony Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6762",
+    "name": "TDK Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6770",
+    "name": "Alps Alpine Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6841",
+    "name": "Yokogawa Electric Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6857",
+    "name": "Advantest Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6861",
+    "name": "Keyence Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6902",
+    "name": "Denso Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6920",
+    "name": "Lasertec",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6954",
+    "name": "FANUC Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6963",
+    "name": "Rohm Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6971",
+    "name": "Kyocera Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6976",
+    "name": "Taiyo Yuden Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6981",
+    "name": "Murata Manufacturing Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "6988",
+    "name": "Nitto Denko",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7004",
+    "name": "Kanadevia Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7011",
+    "name": "Mitsubishi Heavy Industries, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7012",
+    "name": "Kawasaki Heavy Industries, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7013",
+    "name": "IHI Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7186",
+    "name": "Yokohama Financial Group",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7201",
+    "name": "Nissan Motor Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7202",
+    "name": "Isuzu Motors Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7203",
+    "name": "Toyota Motor Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7211",
+    "name": "Mitsubishi Motors Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7261",
+    "name": "Mazda Motor Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7267",
+    "name": "Honda Motor Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7269",
+    "name": "Suzuki Motor Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7270",
+    "name": "Subaru Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7272",
+    "name": "Yamaha Motor Company, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7453",
+    "name": "Muji Co., Ltd",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7532",
+    "name": "Pan Pacific International Holdings Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7731",
+    "name": "Nikon Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7733",
+    "name": "Olympus Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7735",
+    "name": "SCREEN Holdings",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7741",
+    "name": "Hoya Corporation",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7751",
+    "name": "Canon Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7752",
+    "name": "Ricoh Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7832",
+    "name": "Bandai Namco Holdings, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7911",
+    "name": "Toppan Printing Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7912",
+    "name": "Dai Nippon Printing Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7951",
+    "name": "Yamaha Corporation",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "7974",
+    "name": "Nintendo Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8001",
+    "name": "Itochu Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8002",
+    "name": "Marubeni Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8015",
+    "name": "Toyota Tsusho Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8031",
+    "name": "Mitsui & Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8035",
+    "name": "Tokyo Electron Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8053",
+    "name": "Sumitomo Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8058",
+    "name": "Mitsubishi Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8233",
+    "name": "Takashimaya Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8252",
+    "name": "Marui Group Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8253",
+    "name": "Credit Saison Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8267",
+    "name": "Aeon Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8304",
+    "name": "Aozora Bank, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8306",
+    "name": "Mitsubishi UFJ Financial Group, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8308",
+    "name": "Resona Holdings, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8309",
+    "name": "Sumitomo Mitsui Trust Holdings, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8316",
+    "name": "Sumitomo Mitsui Financial Group, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8331",
+    "name": "The Chiba Bank, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8354",
+    "name": "Fukuoka Financial Group, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8411",
+    "name": "Mizuho Financial Group, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8591",
+    "name": "Orix Co.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8601",
+    "name": "Daiwa Securities Group Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8604",
+    "name": "Nomura Holdings, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8630",
+    "name": "Sompo Holdings, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8697",
+    "name": "Japan Exchange Group Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8725",
+    "name": "MS&AD Insurance Group, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8750",
+    "name": "Dai-ichi Life Insurance Company, Limited",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8766",
+    "name": "Tokio Marine Holdings, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8795",
+    "name": "T&D Holdings, Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8801",
+    "name": "Mitsui Fudosan Co., Ltd",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8802",
+    "name": "Mitsubishi Estate Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8804",
+    "name": "Tokyo Tatemono Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "8830",
+    "name": "Sumitomo Realty & Development Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9001",
+    "name": "Tobu Railway Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9005",
+    "name": "Tokyu Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9007",
+    "name": "Odakyu Electric Railway Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9008",
+    "name": "Keio Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9009",
+    "name": "Keisei Electric Railway Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9020",
+    "name": "East Japan Railway Company",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9021",
+    "name": "West Japan Railway Company",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9022",
+    "name": "Central Japan Railway Company",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9064",
+    "name": "Yamato Holdings Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9101",
+    "name": "Nippon Yusen K.K.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9104",
+    "name": "Mitsui O.S.K. Lines, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9107",
+    "name": "Kawasaki Kisen Kaisha, Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9147",
+    "name": "Nippon Express Holdings Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9201",
+    "name": "Japan Airlines Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9202",
+    "name": "ANA Holdings Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9432",
+    "name": "Nippon Telegraph & Telephone Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9433",
+    "name": "KDDI Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9434",
+    "name": "SoftBank Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9501",
+    "name": "Tokyo Electric Power Company Holdings, Incorporated",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9502",
+    "name": "Chubu Electric Power Co., Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9503",
+    "name": "The Kansai Electric Power Co., Inc.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9531",
+    "name": "Tokyo Gas Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9532",
+    "name": "Osaka Gas Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9602",
+    "name": "Toho Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9735",
+    "name": "Secom Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9766",
+    "name": "Konami Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9843",
+    "name": "Nitori Holdings Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9983",
+    "name": "Fast Retailing Co., Ltd.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
+    ]
+  },
+  {
+    "symbol": "9984",
+    "name": "SoftBank Group Corp.",
+    "market": "JP",
+    "indices": [
+      "nikkei225"
     ]
   },
   {

@@ -1,0 +1,122 @@
+[
+  {
+    "symbol": "AAPL",
+    "name": "Apple"
+  },
+  {
+    "symbol": "AMGN",
+    "name": "Amgen"
+  },
+  {
+    "symbol": "AMZN",
+    "name": "Amazon"
+  },
+  {
+    "symbol": "AXP",
+    "name": "American Express"
+  },
+  {
+    "symbol": "BA",
+    "name": "Boeing"
+  },
+  {
+    "symbol": "CAT",
+    "name": "Caterpillar"
+  },
+  {
+    "symbol": "CRM",
+    "name": "Salesforce"
+  },
+  {
+    "symbol": "CSCO",
+    "name": "Cisco"
+  },
+  {
+    "symbol": "CVX",
+    "name": "Chevron"
+  },
+  {
+    "symbol": "DIS",
+    "name": "Disney"
+  },
+  {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Class A)"
+  },
+  {
+    "symbol": "GS",
+    "name": "Goldman Sachs"
+  },
+  {
+    "symbol": "HD",
+    "name": "Home Depot"
+  },
+  {
+    "symbol": "HON",
+    "name": "Honeywell Technologies"
+  },
+  {
+    "symbol": "IBM",
+    "name": "IBM"
+  },
+  {
+    "symbol": "JNJ",
+    "name": "Johnson & Johnson"
+  },
+  {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase"
+  },
+  {
+    "symbol": "KO",
+    "name": "Coca-Cola"
+  },
+  {
+    "symbol": "MCD",
+    "name": "McDonald's"
+  },
+  {
+    "symbol": "MMM",
+    "name": "3M"
+  },
+  {
+    "symbol": "MRK",
+    "name": "Merck"
+  },
+  {
+    "symbol": "MSFT",
+    "name": "Microsoft"
+  },
+  {
+    "symbol": "NKE",
+    "name": "Nike"
+  },
+  {
+    "symbol": "NVDA",
+    "name": "Nvidia"
+  },
+  {
+    "symbol": "PG",
+    "name": "Procter & Gamble"
+  },
+  {
+    "symbol": "SHW",
+    "name": "Sherwin-Williams"
+  },
+  {
+    "symbol": "TRV",
+    "name": "Travelers"
+  },
+  {
+    "symbol": "UNH",
+    "name": "UnitedHealth Group"
+  },
+  {
+    "symbol": "V",
+    "name": "Visa"
+  },
+  {
+    "symbol": "WMT",
+    "name": "Walmart"
+  }
+]
